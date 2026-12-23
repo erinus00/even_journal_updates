@@ -15,23 +15,64 @@
 //
 // Detail requests are persisted in the phone webview's localStorage
 // (key below) as a queue of {pmid, title, journal, requestedAt, status}.
-// If DETAIL_REQUEST_ENDPOINT is set, each request/cancel is also POSTed
-// there as JSON; failures leave the item queued locally. With the default
-// empty endpoint nothing leaves the phone: Muse's daily check (or a future
-// backend) reads the exported queue and delivers the detailed Korean
-// summary in chat. In the webview console, `exportDetailRequests()`
+// Each new request is also POSTed as JSON text to a private ntfy.sh
+// topic; Muse polls that topic periodically and delivers detailed
+// Korean summaries of starred articles in chat. Failures leave the
+// item queued locally. In the webview console, `exportDetailRequests()`
 // returns the queue as a JSON string for manual handoff.
 //
-// Data is bundled from src/data/articles.json, generated from the sample
-// report. A later version can fetch fresh JSON over the network instead
-// (that needs a "network" permission with a whitelist in app.json).
+// Data: on startup the app fetches the latest articles.json from
+// GitHub Pages (updated daily by Muse's cron), falling back to the
+// bundled src/data/articles.json if the fetch fails or times out.
+// That needs the "network" permission whitelist in app.json to include
+// https://erinus00.github.io.
 import { waitForEvenAppBridge, TextContainerProperty, TextContainerUpgrade, CreateStartUpPageContainer, OsEventTypeList, } from '@evenrealities/even_hub_sdk';
 import data from './data/articles.json';
-// Set to a backend URL to POST detail requests as they happen.
-// Empty (default): requests stay in the local queue only.
-const DETAIL_REQUEST_ENDPOINT = '';
+// ntfy.sh topic Muse polls for detail requests. The topic name is in
+// the public bundle by necessity; payloads carry only PMID/title/journal.
+const DETAIL_REQUEST_ENDPOINT = 'https://ntfy.envs.net/even-journal-1bc7edcc6dd0f53839344f88';
 const STORAGE_KEY = 'even-journal-detail-requests-v1';
-const articles = data.articles;
+// Latest article data, refreshed daily on GitHub Pages. The date query
+// busts the Pages/CDN cache so a same-day update shows up on relaunch.
+const LATEST_DATA_URL = 'https://erinus00.github.io/even_journal_updates/articles.json';
+const bundledArticles = data.articles;
+function isArticleArray(value) {
+    return (Array.isArray(value) &&
+        value.length > 0 &&
+        value.every((a) => a !== null &&
+            typeof a === 'object' &&
+            typeof a.pmid === 'string' &&
+            typeof a.titleKo === 'string' &&
+            typeof a.detailKo === 'string' &&
+            typeof a.summaryKo?.purpose === 'string' &&
+            typeof a.summaryKo?.design === 'string' &&
+            typeof a.summaryKo?.result === 'string'));
+}
+async function loadLatestArticles() {
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 4000);
+    try {
+        const today = new Date().toISOString().slice(0, 10);
+        const res = await fetch(`${LATEST_DATA_URL}?t=${today}`, {
+            signal: controller.signal,
+            cache: 'no-store',
+        });
+        if (!res.ok)
+            return bundledArticles;
+        const json = await res.json();
+        const list = json?.articles;
+        return isArticleArray(list) ? list : bundledArticles;
+    }
+    catch {
+        return bundledArticles; // offline / timeout / bad payload: bundled data
+    }
+    finally {
+        clearTimeout(timer);
+    }
+}
+// Render bundled data immediately; swap in the fetched latest data
+// once it arrives (see below, after the startup page is created).
+let articles = bundledArticles;
 let index = 0;
 let detailMode = false;
 let detailPage = 0;
@@ -66,10 +107,12 @@ async function postToEndpoint(payload) {
     if (!DETAIL_REQUEST_ENDPOINT)
         return false;
     try {
+        // ntfy.sh accepts a plain-text body; send JSON as text so the
+        // request stays a CORS-simple request (no preflight).
         const res = await fetch(DETAIL_REQUEST_ENDPOINT, {
             method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify(payload),
+            keepalive: true,
         });
         return res.ok;
     }
@@ -100,8 +143,15 @@ async function toggleDetailRequest(article) {
         saveRequests(requests);
     }
 }
-// Manual queue export for the prototype (webview console / future bridge).
-;
+// Resend any locally queued requests that never reached ntfy.
+void (async () => {
+    for (const r of requests.filter((x) => x.status === 'queued')) {
+        if (await postToEndpoint({ action: 'request', ...r })) {
+            requests = requests.map((x) => x.pmid === r.pmid ? { ...x, status: 'sent' } : x);
+            saveRequests(requests);
+        }
+    }
+})();
 window.exportDetailRequests = () => JSON.stringify(requests, null, 2);
 function detailPages(a) {
     const paras = a.detailKo.split('\n').filter(Boolean);
@@ -193,6 +243,18 @@ const result = await bridge.createStartUpPageContainer(new CreateStartUpPageCont
 if (result !== 0) {
     console.error('createStartUpPageContainer failed:', result);
 }
+// Swap in today's data from GitHub Pages when it arrives; on any
+// failure loadLatestArticles returns the bundled list, so this is a
+// no-op offline. Keep the current position, clamped to the new list.
+void loadLatestArticles().then((latest) => {
+    if (latest === bundledArticles)
+        return;
+    articles = latest;
+    index = Math.min(index, articles.length - 1);
+    detailMode = false;
+    detailPage = 0;
+    refresh();
+});
 function show(i) {
     if (articles.length === 0)
         return;
