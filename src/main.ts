@@ -3,10 +3,14 @@
 // Shows one article at a time on the 576x288 glasses canvas:
 // journal + date + position, Korean title, and a short structured Korean
 // summary in three items: 목적 (purpose) / 연구 형태 (design) / 결과 (result).
-//   tap / scroll down  -> next article
-//   scroll up          -> previous article
-//   long press         -> toggle "자세히 정리해 주세요" request for the
-//                         current article (request / cancel)
+//   tap / scroll down  -> next article (in detail view: next detail page,
+//                         then next article after the last page)
+//   scroll up          -> previous article (in detail view: previous
+//                         detail page, then previous article)
+//   long press         -> toggle the detailed Korean summary (목적/방법/
+//                         결과/의의, bundled detailKo) for the current
+//                         article, shown directly on the glasses; entering
+//                         detail view also records a ★ request in the queue
 //   double tap         -> exit (system confirmation dialog)
 //
 // Detail requests are persisted in the phone webview's localStorage
@@ -42,6 +46,7 @@ interface Article {
     design: string
     result: string
   }
+  detailKo: string
   url: string
   doi: string
 }
@@ -61,6 +66,8 @@ const STORAGE_KEY = 'even-journal-detail-requests-v1'
 
 const articles = data.articles as Article[]
 let index = 0
+let detailMode = false
+let detailPage = 0
 let notice = ''
 let noticeTimer: ReturnType<typeof setTimeout> | undefined
 // A long press may be followed by a CLICK on release; swallow that click
@@ -106,19 +113,12 @@ async function postToEndpoint(payload: Record<string, unknown>): Promise<boolean
 }
 
 async function toggleDetailRequest(article: Article): Promise<void> {
-  if (isRequested(article.pmid)) {
-    requests = requests.filter((r) => r.pmid !== article.pmid)
-    saveRequests(requests)
-    showNotice('자세히 정리 요청 취소됨')
-    void postToEndpoint({
-      action: 'cancel',
-      pmid: article.pmid,
-      title: article.titleEn,
-      journal: article.journal,
-      requestedAt: new Date().toISOString(),
-    })
-    return
-  }
+  // Long press toggles the on-glasses detailed summary. The queue below
+  // is secondary bookkeeping (★) for a future Muse handoff.
+  detailMode = !detailMode
+  detailPage = 0
+  refresh()
+  if (!detailMode || isRequested(article.pmid)) return
   const request: DetailRequest = {
     pmid: article.pmid,
     title: article.titleEn,
@@ -128,7 +128,6 @@ async function toggleDetailRequest(article: Article): Promise<void> {
   }
   requests = [...requests, request]
   saveRequests(requests)
-  showNotice('자세히 정리 요청됨 ✓')
   const sent = await postToEndpoint({ action: 'request', ...request })
   if (sent) {
     requests = requests.map((r) =>
@@ -142,14 +141,40 @@ async function toggleDetailRequest(article: Article): Promise<void> {
 ;(window as unknown as Record<string, unknown>).exportDetailRequests = () =>
   JSON.stringify(requests, null, 2)
 
+function detailPages(a: Article): string[] {
+  const paras = a.detailKo.split('\n').filter(Boolean)
+  const pages: string[] = []
+  let cur = ''
+  for (const para of paras) {
+    if (cur && (cur + '\n' + para).length > 230) {
+      pages.push(cur)
+      cur = para
+    } else {
+      cur = cur ? cur + '\n' + para : para
+    }
+  }
+  if (cur) pages.push(cur)
+  return pages.length ? pages : ['상세 요약이 없습니다.']
+}
+
 function render(i: number): string {
   if (articles.length === 0) {
     return '새 논문이 없습니다.\n\n더블 탭: 종료'
   }
   const a = articles[i]
+  if (detailMode) {
+    const pages = detailPages(a)
+    detailPage = Math.min(detailPage, pages.length - 1)
+    return [
+      `[상세] ${a.journal}  (${i + 1}/${articles.length}) · ${detailPage + 1}/${pages.length}쪽`,
+      a.titleKo,
+      pages[detailPage],
+      '탭/아래: 다음 쪽 · 위: 이전 쪽 · 길게: 짧은 요약으로',
+    ].join('\n')
+  }
   const lines = [
     `[${a.journal}] ${a.pubDate}  (${i + 1}/${articles.length})` +
-      (requests.length > 0 ? `  · 정리 요청 ${requests.length}편` : ''),
+      (requests.length > 0 ? `  · ★ ${requests.length}편` : ''),
     '',
     a.titleKo,
     `목적: ${a.summaryKo.purpose}`,
@@ -159,7 +184,7 @@ function render(i: number): string {
   if (notice) {
     lines.push(notice)
   } else if (isRequested(a.pmid)) {
-    lines.push('★ 자세히 정리 요청됨 ✓ · 길게 누르면 취소')
+    lines.push('★ 길게 누르기: 자세히 정리 보기')
   } else {
     lines.push('길게 누르기: 자세히 정리해 주세요')
   }
@@ -217,6 +242,8 @@ if (result !== 0) {
 function show(i: number): void {
   if (articles.length === 0) return
   index = (i + articles.length) % articles.length
+  detailMode = false
+  detailPage = 0
   notice = ''
   clearTimeout(noticeTimer)
   refresh()
@@ -253,8 +280,18 @@ bridge.onEvenHubEvent((event) => {
     if (sysType === OsEventTypeList.CLICK_EVENT && Date.now() < suppressClickUntil) {
       return
     }
-    show(index + 1)
+    if (detailMode && detailPage < detailPages(articles[index]).length - 1) {
+      detailPage += 1
+      refresh()
+    } else {
+      show(index + 1)
+    }
   } else if (textType === OsEventTypeList.SCROLL_TOP_EVENT) {
-    show(index - 1)
+    if (detailMode && detailPage > 0) {
+      detailPage -= 1
+      refresh()
+    } else {
+      show(index - 1)
+    }
   }
 })
