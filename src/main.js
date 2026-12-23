@@ -1,34 +1,178 @@
 // 감염 저널 새 논문 — Even Realities G2 (Even Hub) plugin prototype.
 //
 // Shows one article at a time on the 576x288 glasses canvas:
-// journal + date + position, Korean title, one-line Korean summary.
-//   tap / scroll down  -> next article
-//   scroll up          -> previous article
+// journal + date + position, Korean title, and a short structured Korean
+// summary in three items: 목적 (purpose) / 연구 형태 (design) / 결과 (result).
+//   tap / scroll down  -> next article (in detail view: next detail page,
+//                         then next article after the last page)
+//   scroll up          -> previous article (in detail view: previous
+//                         detail page, then previous article)
+//   long press         -> toggle the detailed Korean summary (목적/방법/
+//                         결과/의의, bundled detailKo) for the current
+//                         article, shown directly on the glasses; entering
+//                         detail view also records a ★ request in the queue
 //   double tap         -> exit (system confirmation dialog)
+//
+// Detail requests are persisted in the phone webview's localStorage
+// (key below) as a queue of {pmid, title, journal, requestedAt, status}.
+// If DETAIL_REQUEST_ENDPOINT is set, each request/cancel is also POSTed
+// there as JSON; failures leave the item queued locally. With the default
+// empty endpoint nothing leaves the phone: Muse's daily check (or a future
+// backend) reads the exported queue and delivers the detailed Korean
+// summary in chat. In the webview console, `exportDetailRequests()`
+// returns the queue as a JSON string for manual handoff.
 //
 // Data is bundled from src/data/articles.json, generated from the sample
 // report. A later version can fetch fresh JSON over the network instead
 // (that needs a "network" permission with a whitelist in app.json).
 import { waitForEvenAppBridge, TextContainerProperty, TextContainerUpgrade, CreateStartUpPageContainer, OsEventTypeList, } from '@evenrealities/even_hub_sdk';
 import data from './data/articles.json';
+// Set to a backend URL to POST detail requests as they happen.
+// Empty (default): requests stay in the local queue only.
+const DETAIL_REQUEST_ENDPOINT = '';
+const STORAGE_KEY = 'even-journal-detail-requests-v1';
 const articles = data.articles;
 let index = 0;
+let detailMode = false;
+let detailPage = 0;
+let notice = '';
+let noticeTimer;
+// A long press may be followed by a CLICK on release; swallow that click
+// so requesting a summary does not also advance to the next article.
+let suppressClickUntil = 0;
+function loadRequests() {
+    try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        const parsed = raw ? JSON.parse(raw) : [];
+        return Array.isArray(parsed) ? parsed : [];
+    }
+    catch {
+        return [];
+    }
+}
+function saveRequests(requests) {
+    try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(requests));
+    }
+    catch {
+        // Storage unavailable (private mode etc.): keep working in-memory only.
+    }
+}
+let requests = loadRequests();
+function isRequested(pmid) {
+    return requests.some((r) => r.pmid === pmid);
+}
+async function postToEndpoint(payload) {
+    if (!DETAIL_REQUEST_ENDPOINT)
+        return false;
+    try {
+        const res = await fetch(DETAIL_REQUEST_ENDPOINT, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(payload),
+        });
+        return res.ok;
+    }
+    catch {
+        return false; // offline etc.: item stays queued locally
+    }
+}
+async function toggleDetailRequest(article) {
+    // Long press toggles the on-glasses detailed summary. The queue below
+    // is secondary bookkeeping (★) for a future Muse handoff.
+    detailMode = !detailMode;
+    detailPage = 0;
+    refresh();
+    if (!detailMode || isRequested(article.pmid))
+        return;
+    const request = {
+        pmid: article.pmid,
+        title: article.titleEn,
+        journal: article.journal,
+        requestedAt: new Date().toISOString(),
+        status: 'queued',
+    };
+    requests = [...requests, request];
+    saveRequests(requests);
+    const sent = await postToEndpoint({ action: 'request', ...request });
+    if (sent) {
+        requests = requests.map((r) => r.pmid === request.pmid ? { ...r, status: 'sent' } : r);
+        saveRequests(requests);
+    }
+}
+// Manual queue export for the prototype (webview console / future bridge).
+;
+window.exportDetailRequests = () => JSON.stringify(requests, null, 2);
+function detailPages(a) {
+    const paras = a.detailKo.split('\n').filter(Boolean);
+    const pages = [];
+    let cur = '';
+    for (const para of paras) {
+        if (cur && (cur + '\n' + para).length > 230) {
+            pages.push(cur);
+            cur = para;
+        }
+        else {
+            cur = cur ? cur + '\n' + para : para;
+        }
+    }
+    if (cur)
+        pages.push(cur);
+    return pages.length ? pages : ['상세 요약이 없습니다.'];
+}
 function render(i) {
     if (articles.length === 0) {
         return '새 논문이 없습니다.\n\n더블 탭: 종료';
     }
     const a = articles[i];
-    return [
-        `[${a.journal}] ${a.pubDate}  (${i + 1}/${articles.length})`,
+    if (detailMode) {
+        const pages = detailPages(a);
+        detailPage = Math.min(detailPage, pages.length - 1);
+        return [
+            `[상세] ${a.journal}  (${i + 1}/${articles.length}) · ${detailPage + 1}/${pages.length}쪽`,
+            a.titleKo,
+            pages[detailPage],
+            '탭/아래: 다음 쪽 · 위: 이전 쪽 · 길게: 짧은 요약으로',
+        ].join('\n');
+    }
+    const lines = [
+        `[${a.journal}] ${a.pubDate}  (${i + 1}/${articles.length})` +
+            (requests.length > 0 ? `  · ★ ${requests.length}편` : ''),
         '',
         a.titleKo,
-        '',
-        a.summaryKo,
-        '',
-        '탭/아래 스크롤: 다음 · 위 스크롤: 이전 · 더블 탭: 종료',
-    ].join('\n');
+        `목적: ${a.summaryKo.purpose}`,
+        `형태: ${a.summaryKo.design}`,
+        `결과: ${a.summaryKo.result}`,
+    ];
+    if (notice) {
+        lines.push(notice);
+    }
+    else if (isRequested(a.pmid)) {
+        lines.push('★ 길게 누르기: 자세히 정리 보기');
+    }
+    else {
+        lines.push('길게 누르기: 자세히 정리해 주세요');
+    }
+    lines.push('탭/아래: 다음 · 위: 이전 · 더블 탭: 종료');
+    return lines.join('\n');
 }
 const bridge = await waitForEvenAppBridge();
+function refresh() {
+    bridge.textContainerUpgrade(new TextContainerUpgrade({
+        containerID: 1,
+        containerName: 'main',
+        content: render(index),
+    }));
+}
+function showNotice(text) {
+    notice = text;
+    refresh();
+    clearTimeout(noticeTimer);
+    noticeTimer = setTimeout(() => {
+        notice = '';
+        refresh();
+    }, 2500);
+}
 const mainText = new TextContainerProperty({
     xPosition: 0,
     yPosition: 0,
@@ -53,15 +197,17 @@ function show(i) {
     if (articles.length === 0)
         return;
     index = (i + articles.length) % articles.length;
-    bridge.textContainerUpgrade(new TextContainerUpgrade({
-        containerID: 1,
-        containerName: 'main',
-        content: render(index),
-    }));
+    detailMode = false;
+    detailPage = 0;
+    notice = '';
+    clearTimeout(noticeTimer);
+    refresh();
 }
 bridge.onEvenHubEvent((event) => {
-    // Taps arrive on sysEvent; scroll-boundary events arrive on textEvent.
-    // Hosts may omit the protobuf zero value for CLICK_EVENT.
+    // Taps and long presses arrive on sysEvent; scroll-boundary events
+    // arrive on textEvent. Hosts may omit the protobuf zero value for
+    // CLICK_EVENT. SDK 0.0.16 OsEventTypeList includes LONG_PRESS_EVENT (9)
+    // and LONG_PRESS_RELEASE_EVENT (10).
     const sysType = event.sysEvent
         ? event.sysEvent.eventType ?? OsEventTypeList.CLICK_EVENT
         : undefined;
@@ -71,11 +217,36 @@ bridge.onEvenHubEvent((event) => {
         bridge.shutDownPageContainer(1);
         return;
     }
+    if (sysType === OsEventTypeList.LONG_PRESS_EVENT) {
+        suppressClickUntil = Date.now() + 1000;
+        if (articles.length > 0)
+            void toggleDetailRequest(articles[index]);
+        return;
+    }
+    if (sysType === OsEventTypeList.LONG_PRESS_RELEASE_EVENT) {
+        suppressClickUntil = Date.now() + 500;
+        return;
+    }
     if (sysType === OsEventTypeList.CLICK_EVENT ||
         textType === OsEventTypeList.SCROLL_BOTTOM_EVENT) {
-        show(index + 1);
+        if (sysType === OsEventTypeList.CLICK_EVENT && Date.now() < suppressClickUntil) {
+            return;
+        }
+        if (detailMode && detailPage < detailPages(articles[index]).length - 1) {
+            detailPage += 1;
+            refresh();
+        }
+        else {
+            show(index + 1);
+        }
     }
     else if (textType === OsEventTypeList.SCROLL_TOP_EVENT) {
-        show(index - 1);
+        if (detailMode && detailPage > 0) {
+            detailPage -= 1;
+            refresh();
+        }
+        else {
+            show(index - 1);
+        }
     }
 });
