@@ -21,9 +21,11 @@
 // item queued locally. In the webview console, `exportDetailRequests()`
 // returns the queue as a JSON string for manual handoff.
 //
-// Data is bundled from src/data/articles.json, generated from the sample
-// report. A later version can fetch fresh JSON over the network instead
-// (that needs a "network" permission with a whitelist in app.json).
+// Data: on startup the app fetches the latest articles.json from
+// GitHub Pages (updated daily by Muse's cron), falling back to the
+// bundled src/data/articles.json if the fetch fails or times out.
+// That needs the "network" permission whitelist in app.json to include
+// https://erinus00.github.io.
 
 import {
   waitForEvenAppBridge,
@@ -62,8 +64,53 @@ interface DetailRequest {
 // the public bundle by necessity; payloads carry only PMID/title/journal.
 const DETAIL_REQUEST_ENDPOINT = 'https://ntfy.envs.net/even-journal-1bc7edcc6dd0f53839344f88'
 const STORAGE_KEY = 'even-journal-detail-requests-v1'
+// Latest article data, refreshed daily on GitHub Pages. The date query
+// busts the Pages/CDN cache so a same-day update shows up on relaunch.
+const LATEST_DATA_URL = 'https://erinus00.github.io/even_journal_updates/articles.json'
 
-const articles = data.articles as Article[]
+const bundledArticles = data.articles as Article[]
+
+function isArticleArray(value: unknown): value is Article[] {
+  return (
+    Array.isArray(value) &&
+    value.length > 0 &&
+    value.every(
+      (a) =>
+        a !== null &&
+        typeof a === 'object' &&
+        typeof (a as Article).pmid === 'string' &&
+        typeof (a as Article).titleKo === 'string' &&
+        typeof (a as Article).detailKo === 'string' &&
+        typeof (a as Article).summaryKo?.purpose === 'string' &&
+        typeof (a as Article).summaryKo?.design === 'string' &&
+        typeof (a as Article).summaryKo?.result === 'string',
+    )
+  )
+}
+
+async function loadLatestArticles(): Promise<Article[]> {
+  const controller = new AbortController()
+  const timer = setTimeout(() => controller.abort(), 4000)
+  try {
+    const today = new Date().toISOString().slice(0, 10)
+    const res = await fetch(`${LATEST_DATA_URL}?t=${today}`, {
+      signal: controller.signal,
+      cache: 'no-store',
+    })
+    if (!res.ok) return bundledArticles
+    const json: unknown = await res.json()
+    const list = (json as { articles?: unknown })?.articles
+    return isArticleArray(list) ? list : bundledArticles
+  } catch {
+    return bundledArticles // offline / timeout / bad payload: bundled data
+  } finally {
+    clearTimeout(timer)
+  }
+}
+
+// Render bundled data immediately; swap in the fetched latest data
+// once it arrives (see below, after the startup page is created).
+let articles = bundledArticles
 let index = 0
 let detailMode = false
 let detailPage = 0
@@ -251,6 +298,18 @@ const result = await bridge.createStartUpPageContainer(
 if (result !== 0) {
   console.error('createStartUpPageContainer failed:', result)
 }
+
+// Swap in today's data from GitHub Pages when it arrives; on any
+// failure loadLatestArticles returns the bundled list, so this is a
+// no-op offline. Keep the current position, clamped to the new list.
+void loadLatestArticles().then((latest) => {
+  if (latest === bundledArticles) return
+  articles = latest
+  index = Math.min(index, articles.length - 1)
+  detailMode = false
+  detailPage = 0
+  refresh()
+})
 
 function show(i: number): void {
   if (articles.length === 0) return
