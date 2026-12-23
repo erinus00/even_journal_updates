@@ -1,7 +1,52 @@
 {
-  "generatedAt": "2026-12-23",
-  "source": "PubMed E-utilities, edat 2026-12-17..2026-12-23",
+  "generatedAt": "2026-12-24",
+  "source": "PubMed E-utilities, daily check 2026-12-24 (edat 2026-12-20..2026-12-23)",
   "articles": [
+    {
+      "pmid": "43231637",
+      "journal": "J Infect Dis",
+      "pubDate": "2026-12-23",
+      "titleEn": "A Long-acting Monoclonal Antibody for the Prevention of Argentine Hemorrhagic Fever.",
+      "titleKo": "아르헨티나 출혈열 예방을 위한 지속형 단클론항체",
+      "summaryKo": {
+        "purpose": "후닌바이러스에 대한 반감기 연장 단클론항체 hu199LA의 예방 효과 평가",
+        "design": "비인간 영장류 모델, 감염 1개월 전 5 또는 15 mg/kg 단회 정맥투여",
+        "result": "두 용량 모두 치명적 감염에서 100% 보호, 임상질환은 없었고 일시적 혈액학적 이상만 관찰"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43231637/",
+      "doi": "10.1093/infdis/jiag615",
+      "detailKo": "목적: 아르헨티나 출혈열의 원인인 후닌바이러스에 대해, 반감기를 늘린 단클론항체 hu199LA가 예방 효과가 있는지 평가했다.\n방법: 비인간 영장류 모델에서 감염 1개월 전에 hu199LA 5 mg/kg 또는 15 mg/kg을 한 번 정맥투여한 뒤 바이러스에 노출시켰다.\n결과: 두 용량 모두 치명적 감염으로부터 100% 보호했다. 치료받은 동물에서는 임상질환이 나타나지 않았으나, 감염 후 일시적인 혈액학적 이상은 관찰됐다.\n의의: 단회 투여로 한 달 뒤 감염까지 완전 보호가 가능해, 후닌바이러스에 대한 지속형 의료대응수단으로 추가 개발할 근거가 된다. 다만 초록에 동물 수 등 세부 정보는 제시되지 않았다."
+    },
+    {
+      "pmid": "43231185",
+      "journal": "J Infect Dis",
+      "pubDate": "2026-12-23",
+      "titleEn": "Preclinical Assessment of Phage K Therapy Strategies for Methicillin-Resistant Staphylococcus epidermidis Foreign Body-Associated Osteomyelitis Managed with Revision Surgery in Rats.",
+      "titleKo": "메티실린 내성 표피포도알균 이물 관련 골수염에서 파지 K 치료 전략 (쥐 모델)",
+      "summaryKo": {
+        "purpose": "이물 관련 골수염에서 국소 파지 K 단독·반코마이신 병용 전략 평가",
+        "design": "메티실린 내성 표피포도알균 감염 쥐 53마리, 재수술 후 3주간 치료",
+        "result": "파지+반코마이신 병용 시 경골 세균부담 2.1 log10 CFU/g 감소, 치료 관련 독성 없음"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43231185/",
+      "doi": "10.1093/infdis/jiag611",
+      "detailKo": "목적: 이물 관련 골수염에서 항생제 보조치료로 쓰는 파지 치료의 투여·용량 전략을 정하기 위해, 국소 파지 K 단독과 반코마이신 병용을 평가했다.\n방법: 메티실린 내성 표피포도알균을 묻힌 정형외과 나사와 경골 접종으로 쥐 53마리에 감염을 만들었다. 감염 2주 후 재수술 여부와 나사 침지액(PBS 또는 파지)을 달리하고, 무치료·반코마이신 복강투여·나사 주변 파지 주사·병용을 12시간마다 3주간 시행했다. 나사와 경골의 정량배양, 조직병리, 혈액검사, 혈청 파지 중화활성으로 평가했다.\n결과: 국소 파지와 반코마이신 병용은 무치료에 비해 경골 세균부담을 2.1 log10 CFU/g 줄였다. 치료 관련 독성은 없었으나, 반복 노출로 혈청 파지 중화활성이 늘어 3주차에는 거의 완전 중화에 이르렀다.\n의의: 재수술과 함께 국소 파지를 쓰면 세균부담을 줄일 수 있지만, 중화항체 형성이 장기·반복 치료의 제한이 될 수 있다."
+    },
+    {
+      "pmid": "43230796",
+      "journal": "J Antimicrob Chemother",
+      "pubDate": "2026-12-03",
+      "titleEn": "Nitrate reductase NarGHJI coordinates cell wall remodelling and agmatine metabolism to modulate vancomycin susceptibility in Staphylococcus aureus.",
+      "titleKo": "질산염 환원효소 NarGHJI가 황색포도알균의 세포벽 재형성과 아그마틴 대사를 조절해 반코마이신 감수성에 미치는 영향",
+      "summaryKo": {
+        "purpose": "NarGHJI가 황색포도알균 반코마이신 감수성을 조절하는 기전 규명",
+        "design": "narG 결실 돌연변이, MIC·전자현미경·자가용해·유전자발현·대사체 분석",
+        "result": "narG 파괴 시 반코마이신 감수성 감소, 세포벽 비후·자가용해 감소, 아그마틴 증가"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43230796/",
+      "doi": "10.1093/jac/dkag438",
+      "detailKo": "목적: 반코마이신 내성 황색포도알균에 대한 새 치료표적이 필요한 상황에서, 질산염 환원효소 NarGHJI가 세포벽 역학과 대사 조절을 통해 반코마이신 감수성에 미치는 기전을조사했다.\n방법: 상동재조합으로 narG 결실 돌연변이를 만들고 반코마이신 MIC, 투과전자현미경으로 세포벽 두께, Triton X-100 유도 자가용해, 세포벽 합성·자가용해 관련 유전자 발현, 대사체, 표면 음전하를 평가했다. 서로 다른 유전적 배경에서도 조절 효과가 유지되는지 확인했다.\n결과: USA300 LAC 균주에서 narG를 파괴하면 반코마이신 감수성이 뚜렷이 감소하고 자가용해가 약해지며 세포벽이 두꺼워졌다. 자가용해 관련 lytN·ssaA 발현은 줄고 세포벽 합성 관련 dltA 발현은 늘었다. 아그마틴 증가와 표면 음전하 감소가 반코마이신 결합을 줄일 가능성이 제시됐고, 조절 효과는 어느 정도 균주 의존적이었다.\n의의: NarGHJI는 세포벽 재형성과 아그마틴 매개 표면전하 조절을 함께 통해 반코마이신 감수성을 조절하므로, 감수성을 되돌리는 표적이 될 수 있으나 균주 차이를 고려해야 한다."
+    },
     {
       "pmid": "43216595",
       "journal": "Lancet Infect Dis",
