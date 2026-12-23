@@ -1,0 +1,231 @@
+{
+  "generatedAt": "2026-12-24",
+  "source": "PubMed E-utilities, daily check 2026-12-24 (edat 2026-12-20..2026-12-23)",
+  "articles": [
+    {
+      "pmid": "43231637",
+      "journal": "J Infect Dis",
+      "pubDate": "2026-12-23",
+      "titleEn": "A Long-acting Monoclonal Antibody for the Prevention of Argentine Hemorrhagic Fever.",
+      "titleKo": "아르헨티나 출혈열 예방을 위한 지속형 단클론항체",
+      "summaryKo": {
+        "purpose": "후닌바이러스에 대한 반감기 연장 단클론항체 hu199LA의 예방 효과 평가",
+        "design": "비인간 영장류 모델, 감염 1개월 전 5 또는 15 mg/kg 단회 정맥투여",
+        "result": "두 용량 모두 치명적 감염에서 100% 보호, 임상질환은 없었고 일시적 혈액학적 이상만 관찰"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43231637/",
+      "doi": "10.1093/infdis/jiag615",
+      "detailKo": "목적: 아르헨티나 출혈열의 원인인 후닌바이러스에 대해, 반감기를 늘린 단클론항체 hu199LA가 예방 효과가 있는지 평가했다.\n방법: 비인간 영장류 모델에서 감염 1개월 전에 hu199LA 5 mg/kg 또는 15 mg/kg을 한 번 정맥투여한 뒤 바이러스에 노출시켰다.\n결과: 두 용량 모두 치명적 감염으로부터 100% 보호했다. 치료받은 동물에서는 임상질환이 나타나지 않았으나, 감염 후 일시적인 혈액학적 이상은 관찰됐다.\n의의: 단회 투여로 한 달 뒤 감염까지 완전 보호가 가능해, 후닌바이러스에 대한 지속형 의료대응수단으로 추가 개발할 근거가 된다. 다만 초록에 동물 수 등 세부 정보는 제시되지 않았다."
+    },
+    {
+      "pmid": "43231185",
+      "journal": "J Infect Dis",
+      "pubDate": "2026-12-23",
+      "titleEn": "Preclinical Assessment of Phage K Therapy Strategies for Methicillin-Resistant Staphylococcus epidermidis Foreign Body-Associated Osteomyelitis Managed with Revision Surgery in Rats.",
+      "titleKo": "메티실린 내성 표피포도알균 이물 관련 골수염에서 파지 K 치료 전략 (쥐 모델)",
+      "summaryKo": {
+        "purpose": "이물 관련 골수염에서 국소 파지 K 단독·반코마이신 병용 전략 평가",
+        "design": "메티실린 내성 표피포도알균 감염 쥐 53마리, 재수술 후 3주간 치료",
+        "result": "파지+반코마이신 병용 시 경골 세균부담 2.1 log10 CFU/g 감소, 치료 관련 독성 없음"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43231185/",
+      "doi": "10.1093/infdis/jiag611",
+      "detailKo": "목적: 이물 관련 골수염에서 항생제 보조치료로 쓰는 파지 치료의 투여·용량 전략을 정하기 위해, 국소 파지 K 단독과 반코마이신 병용을 평가했다.\n방법: 메티실린 내성 표피포도알균을 묻힌 정형외과 나사와 경골 접종으로 쥐 53마리에 감염을 만들었다. 감염 2주 후 재수술 여부와 나사 침지액(PBS 또는 파지)을 달리하고, 무치료·반코마이신 복강투여·나사 주변 파지 주사·병용을 12시간마다 3주간 시행했다. 나사와 경골의 정량배양, 조직병리, 혈액검사, 혈청 파지 중화활성으로 평가했다.\n결과: 국소 파지와 반코마이신 병용은 무치료에 비해 경골 세균부담을 2.1 log10 CFU/g 줄였다. 치료 관련 독성은 없었으나, 반복 노출로 혈청 파지 중화활성이 늘어 3주차에는 거의 완전 중화에 이르렀다.\n의의: 재수술과 함께 국소 파지를 쓰면 세균부담을 줄일 수 있지만, 중화항체 형성이 장기·반복 치료의 제한이 될 수 있다."
+    },
+    {
+      "pmid": "43230796",
+      "journal": "J Antimicrob Chemother",
+      "pubDate": "2026-12-03",
+      "titleEn": "Nitrate reductase NarGHJI coordinates cell wall remodelling and agmatine metabolism to modulate vancomycin susceptibility in Staphylococcus aureus.",
+      "titleKo": "질산염 환원효소 NarGHJI가 황색포도알균의 세포벽 재형성과 아그마틴 대사를 조절해 반코마이신 감수성에 미치는 영향",
+      "summaryKo": {
+        "purpose": "NarGHJI가 황색포도알균 반코마이신 감수성을 조절하는 기전 규명",
+        "design": "narG 결실 돌연변이, MIC·전자현미경·자가용해·유전자발현·대사체 분석",
+        "result": "narG 파괴 시 반코마이신 감수성 감소, 세포벽 비후·자가용해 감소, 아그마틴 증가"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43230796/",
+      "doi": "10.1093/jac/dkag438",
+      "detailKo": "목적: 반코마이신 내성 황색포도알균에 대한 새 치료표적이 필요한 상황에서, 질산염 환원효소 NarGHJI가 세포벽 역학과 대사 조절을 통해 반코마이신 감수성에 미치는 기전을조사했다.\n방법: 상동재조합으로 narG 결실 돌연변이를 만들고 반코마이신 MIC, 투과전자현미경으로 세포벽 두께, Triton X-100 유도 자가용해, 세포벽 합성·자가용해 관련 유전자 발현, 대사체, 표면 음전하를 평가했다. 서로 다른 유전적 배경에서도 조절 효과가 유지되는지 확인했다.\n결과: USA300 LAC 균주에서 narG를 파괴하면 반코마이신 감수성이 뚜렷이 감소하고 자가용해가 약해지며 세포벽이 두꺼워졌다. 자가용해 관련 lytN·ssaA 발현은 줄고 세포벽 합성 관련 dltA 발현은 늘었다. 아그마틴 증가와 표면 음전하 감소가 반코마이신 결합을 줄일 가능성이 제시됐고, 조절 효과는 어느 정도 균주 의존적이었다.\n의의: NarGHJI는 세포벽 재형성과 아그마틴 매개 표면전하 조절을 함께 통해 반코마이신 감수성을 조절하므로, 감수성을 되돌리는 표적이 될 수 있으나 균주 차이를 고려해야 한다."
+    },
+    {
+      "pmid": "43216595",
+      "journal": "Lancet Infect Dis",
+      "pubDate": "2026-12-18",
+      "titleEn": "Global mortality associated with 101 pathogens, 1990-2023: a systematic analysis for the Global Burden of Disease Study 2023.",
+      "titleKo": "101개 병원체 관련 전 세계 사망, 1990–2023 (GBD 2023 체계적 분석)",
+      "summaryKo": {
+        "purpose": "101개 병원체 관련 사망 부담과 34년간 변화 추정",
+        "design": "GBD 2023·GRAM 자료 기반 모델링 분석, 204개국",
+        "result": "2023년 사망 1,830만 명으로 1990년보다 감소, 1위는 황색포도알균(157만 명)"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43216595/",
+      "doi": "10.1016/S1473-3099(26)00583-9",
+      "detailKo": "목적: 101개 병원체가 일으키는 전 세계 사망 부담을 1990년부터 2023년까지 비교 가능하게 추정하는 것이다.\n방법: GBD 2023과 GRAM 자료를 이용해 204개 국가·지역, 연령군별로 사망과 손실수명연수를 모델링했다. 감염이 원인인 암·간경변 등 만성질환 사망도 원인 병원체에 귀속시켰다.\n결과: 2023년 101개 병원체 관련 사망은 1,830만 명으로 1990년 2,050만 명보다 줄었고, 사망률은 인구 10만 명당 384.5명에서 226.4명으로 떨어졌다. 사망이 가장 많은 병원체는 황색포도알균, 결핵균, 대장균, SARS-CoV-2, 폐렴구균, HIV 순이었다. 홍역·결핵·폐렴구균 사망은 크게 줄었지만 황색포도알균과 HIV 관련 사망은 늘었다.\n의의: 백신으로 막을 수 있는 병원체 사망은 줄고 있으나, 황색포도알균처럼 부담이 커지는 병원체가 있어 우선순위 재설정이 필요하다."
+    },
+    {
+      "pmid": "43205426",
+      "journal": "Lancet Infect Dis",
+      "pubDate": "2026-12-17",
+      "titleEn": "Infectious keratitis: a comprehensive review.",
+      "titleKo": "감염성 각막염: 종합 리뷰",
+      "summaryKo": {
+        "purpose": "감염성 각막염의 진단·치료와 새 접근 정리",
+        "design": "종합 리뷰",
+        "result": "조기 진단·치료가 시력 보존의 핵심, NGS·AI·항균 펩타이드 등 새 방향 제시"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43205426/",
+      "doi": "10.1016/S1473-3099(26)00476-7",
+      "detailKo": "목적: 감염성 각막염의 진단과 치료를 종합적으로 정리한 리뷰다. 초록이 짧아 세부 권고까지는 초록만으로 알 수 없다.\n방법: 세균·진균·바이러스·기생충 등 원인 병원체 전반과 최신 진단·치료 방향을 개괄했다.\n결과: 감염성 각막염은 전 세계 각막 실명의 주요 원인이며, 소외열대질환으로 분류하자는 제안이 있다. 시력을 지키려면 조기·정확한 진단과 적절한 약물 또는 수술 치료가 핵심이다. 차세대염기서열분석, 인공지능, 항균 펩타이드 등이 새로운 방향으로 제시됐다.\n의의: 특히 저소득 지역에서 조직적인 대응이 필요한 질환으로, 진단 기술 발전이 치료 성적을 바꿀 수 있다."
+    },
+    {
+      "pmid": "43226664",
+      "journal": "Clin Infect Dis",
+      "pubDate": "2026-12-22",
+      "titleEn": "Household Infection Risk Associated With Asymptomatic Pulmonary Tuberculosis in Japan: A Cohort Study.",
+      "titleKo": "무증상 폐결핵과 가구 내 감염 위험 (일본 코호트)",
+      "summaryKo": {
+        "purpose": "무증상 폐결핵의 가구 내 감염 위험 정량화",
+        "design": "일본 접촉자 조사·감시자료 연계 코호트, 지표환자 3,200명",
+        "result": "도말 양성이면 가구 접촉자 IGRA 양성 PR 2.23, 도말 음성이면 뚜렷한 증가 없음"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43226664/",
+      "doi": "10.1093/cid/ciag749",
+      "detailKo": "목적: 무증상 폐결핵 환자의 가구 접촉자 감염 위험이 얼마나 되는지 정량화했다.\n방법: 일본 2021–2023년 접촉자 조사 기록과 국가 결핵 감시자료를 연계했다. 세균학적으로 확진된 폐결핵 환자 3,200명과 가구 접촉자 7,117명을 분석했고, 감염은 IGRA 양성으로 측정했다.\n결과: 가구 접촉자 IGRA 양성률은 무증상 환자에서 6.1%, 호흡기 증상 환자에서 13.2%였다. 무증상이라도 도말 양성이면 감염 위험이 뚜렷이 높았고(유병비 2.23), 도말 음성이면 저노출 대조군과 차이가 없었다(0.86).\n의의: 무증상 결핵이 모두 저위험은 아니다. 도말 등 세균학적 상태로 전파 위험을 나눠 관리해야 한다."
+    },
+    {
+      "pmid": "43203130",
+      "journal": "Clin Infect Dis",
+      "pubDate": "2026-12-17",
+      "titleEn": "Does Universal Chlorhexidine Bathing Plus Targeted Nasal Decolonization Reduce Multidrug-Resistant Organisms in General Medical and Surgical Units? Reanalysis of the ABATE Infection Trial With Improved Statistical Methods.",
+      "titleKo": "보편적 클로르헥시딘 목욕 + 표적 비강 탈집락화와 다제내성균 (ABATE 재분석)",
+      "summaryKo": {
+        "purpose": "클로르헥시딘 목욕+표적 비강 탈집락화의 다제내성균 감소 효과 재평가",
+        "design": "ABATE 감염시험 재분석, 개선된 통계 방법 적용",
+        "result": "다제내성균 임상 배양 11.1% 감소, 기구 보유 환자 혈류감염 28.3% 감소(사후분석)"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43203130/",
+      "doi": "10.1093/cid/ciag743",
+      "detailKo": "목적: 일반 내과·외과 병동에서 보편적 클로르헥시딘 목욕과 표적 비강 탈집락이 다제내성균을 줄이는지 ABATE 시험을 재분석했다. 초록이 짧아 대상 규모 등 세부 방법은 초록에 없다.\n방법: 개선된 통계 방법으로 기존 무작위시험 자료를 다시 분석했다.\n결과: 다제내성균 임상배양이 11.1% 감소했다. 기구를 가진 환자에서는 혈류감염이 28.3% 줄었으나 이는 사후분석 결과다.\n의의: 중환자실 밖 일반 병동에서도 탈집락 전략의 효과가 있을 수 있음을 시사하지만, 사후분석 결과는 해석에 주의가 필요하다."
+    },
+    {
+      "pmid": "43223452",
+      "journal": "Clin Microbiol Infect",
+      "pubDate": "2026-12-21",
+      "titleEn": "Rapid diagnostic tests for bacterial infections: what evidence supports routine use? A systematic review and meta-analysis.",
+      "titleKo": "세균 감염 신속진단검사, 일상 사용을 뒷받침하는 근거는? (체계적 문헌고찰·메타분석)",
+      "summaryKo": {
+        "purpose": "세균 감염 신속진단검사가 환자 중요 결과를 개선하는지 평가",
+        "design": "체계적 문헌고찰·메타분석, 43개 연구 26,068명",
+        "result": "사망 등 환자 중요 결과 개선과 연관 없음"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43223452/",
+      "doi": "10.1016/j.cmi.2026.12.016",
+      "detailKo": "목적: 세균 감염에서 신속 미생물 진단검사가 기존 검사보다 환자 중심 결과를 개선하는지 평가했다.\n방법: 체계적 문헌고찰·메타분석으로, 200명 이상, 동시 대조군 또는 보정 분석이 있는 무작위·비교 연구를 모았다. 43개 연구, 혈류감염·폐렴 환자 26,068명이 포함됐다.\n결과: 사망률 차이는 없었고(위험차 0.00), 입원·항생제 부작용·재입원도 뚜렷한 차이가 없었다. 중증 감염만 대상으로 한 연구는 적어, 부적절한 경험적 치료를 받는 환자에서의 이득은 불확실하다.\n의의: 신속검사 도입만으로 환자 결과가 좋아진다는 근거는 아직 부족하다. 어떤 환자군에서, 치료 경로의 어느 단계에 쓸지가 관건이다."
+    },
+    {
+      "pmid": "43211831",
+      "journal": "Clin Microbiol Infect",
+      "pubDate": "2026-12-18",
+      "titleEn": "Combining arbidol (umifenovir) with oseltamivir in patients with respiratory failure caused by severe influenza (STAR): a randomized, double-blind, placebo-controlled trial.",
+      "titleKo": "중증 인플루엔자 호흡부전에서 아르비돌+오셀타미비르 병용 (STAR 무작위시험)",
+      "summaryKo": {
+        "purpose": "중증 인플루엔자에서 아르비돌 병용 효과 평가",
+        "design": "다기관 이중맹검 위약대조 무작위시험, 200명",
+        "result": "임상 호전까지 중앙값 11일 vs 10일로 유의한 단축 없음"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43211831/",
+      "doi": "10.1016/j.cmi.2026.11.043",
+      "detailKo": "목적: 중증 인플루엔자 입원 환자에서 오셀타미비르에 아르비돌(우미페노비르)을 더하면 임상 결과가 좋아지는지 봤다.\n방법: 다기관 이중눈가림 위약대조 무작위시험. 실내공기 산소포화도 94% 이하인 16세 이상 환자 200명을 7일간 병용군과 단독군으로 나눴다. 일차 지표는 28일 내 임상 호전까지의 시간이다.\n결과: 호전까지 중앙값은 병용군 11.0일, 단독군 10.0일로 유의한 차이가 없었다(P=0.41). 28일 사망률도 7.2% 대 7.0%로 비슷했다. 이차감염은 병용군에서 적었다(11.3% 대 25.0%).\n의의: 병용요법의 전반적 우월성은 입증되지 않았다. 이차감염 감소 가능성은 후속 연구가 필요하다."
+    },
+    {
+      "pmid": "43226695",
+      "journal": "Infect Control Hosp Epidemiol",
+      "pubDate": "2026-12-22",
+      "titleEn": "Enhancements to clinical decision support for optimized Clostridioides difficile testing: a pragmatic randomized trial.",
+      "titleKo": "Clostridioides difficile 검사 최적화를 위한 임상 의사결정지원 강화 (실용적 무작위시험)",
+      "summaryKo": {
+        "purpose": "C. difficile 검사 적절성을 높이는 EHR 의사결정지원 강화 효과 평가",
+        "design": "9개 병원 실용적 무작위시험",
+        "result": "기존 알림보다 적절한 검사를 늘리지 못함"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43226695/",
+      "doi": "10.1017/ice.2026.10626",
+      "detailKo": "목적: C. difficile 과잉 검사를 줄이기 위해 전자의무기록 임상결정의사결정지원(CDS)을 강화하면 검사 적정성이 좋아지는지 평가했다.\n방법: 9개 병원을 실용적 무작위시험으로 나눠, 설사 CDS 오더셋(중재)과 기존 경고 알림(대조)을 비교했다. 적정 검사는 24시간 내 묽은 변 3회 이상, 대장염 증상 1개 이상, 완하제 중단 48시간 이상으로 정의했다.\n결과: 적정 검사의 오즈비는 0.77로 개선이 없었고, 검사율과 병원발생 CDI율도 유의한 차이가 없었다.\n의의: 오더셋 형태의 CDS 강화만으로는 검사 행태가 바뀌지 않았다. 다른 스튜어드십 전략이 필요하다."
+    },
+    {
+      "pmid": "43207553",
+      "journal": "Infect Control Hosp Epidemiol",
+      "pubDate": "2026-12-18",
+      "titleEn": "Persistent multi-facility Candida auris transmission with concurrent Clade I and Clade III clusters despite layered containment measures.",
+      "titleKo": "다층 차단 조치에도 지속된 다기관 Candida auris 전파 (Clade I·III 동시 유행)",
+      "summaryKo": {
+        "purpose": "다기관 Candida auris 지속 전파의 역학과 지속 요인 조사",
+        "design": "유행 조사·전장유전체 분석·내포 환자-대조 분석, 129명",
+        "result": "부적절한 항생제 사용일이 하루 늘 때마다 양성 오즈 34% 증가"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43207553/",
+      "doi": "10.1017/ice.2026.10632",
+      "detailKo": "목적: 여러 시설에 걸친 Candida auris 전파가 왜 지속되는지 기술하고 원인을 분석했다.\n방법: 유병률 조사, 환경 검체, 접촉·병실 추적, 강화 청소, 전용 장비 확대, 전장유전체분석을 시행했다. 소변배양 절차를 바꿔 검출도 높였다.\n결과: 2024년 10월 뉴욕주 첫 Clade III 검출 이후 2026년 7월까지 129명이 영향을 받았고, Clade I과 III 클러스터가 동시에 있었다. 감염 비율 37%, 전체 사망률 29%, 귀속 사망률 3.1%였다. 부적절한 항생제 사용일이 하루 늘 때마다 양성 오즈가 34% 증가했다.\n의의: 시설 간 연결된 전파가 자리 잡으면 통제가 어렵다. 항생제 스튜어드십과 환자 흐름 관리가 예방의 핵심 후보이다."
+    },
+    {
+      "pmid": "43228297",
+      "journal": "Am J Infect Control",
+      "pubDate": "2026-12-22",
+      "titleEn": "Culture-Positive Endotracheal Aspirates Frequently Do Not Meet Surveillance Criteria for Ventilator-Associated Pneumonia: A Five-Year Pediatric Intensive Care Cohort.",
+      "titleKo": "배양 양성 기관흡인액이 인공호흡기 관련 폐렴 감시 기준을 충족하지 못하는 경우 (소아중환자 5년 코호트)",
+      "summaryKo": {
+        "purpose": "배양 양성 기관흡인액이 VAP 감시 기준과 얼마나 일치하는지 정량화",
+        "design": "소아중환자실 후향 코호트, 189명(2017–2021)",
+        "result": "배양 양성의 33.3%만 CDC/NHSN VAP 기준 충족"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43228297/",
+      "doi": "10.1016/j.ajic.2026.12.012",
+      "detailKo": "목적: 소아에서 기관흡인물(ETA) 배양 양성이 실제 인공호흡기연관폐렴(VAP) 감시 기준과 얼마나 일치하는지 봤다.\n방법: 이스탄불 소아중환자실 2017–2021년 후향 코호트. 48시간 넘게 인공호흡하고 ETA 배양을 한 1개월–18세 189명을 CDC/NHSN 소아 VAP 기준으로 판정했다.\n결과: 배양 양성은 54명(28.6%), VAP 기준 충족은 18명(9.5%)으로, 양성 배양의 33.3%만 VAP에 해당했다. VAP가 아닌 배양 양성 36명 중 80.6%가 72시간 이상 항생제를 받았다.\n의의: ETA 배양만으로는 집락과 VAP를 구분하기 어렵다. 영상·임상 소견과 함께 해석해야 불필요한 항생제를 줄일 수 있다."
+    },
+    {
+      "pmid": "43226101",
+      "journal": "J Antimicrob Chemother",
+      "pubDate": "2026-12-03",
+      "titleEn": "In vitro and in vivo activity of daptomycin plus ceftaroline against methicillin- and vancomycin-resistant Staphylococcus epidermidis strains: insights from an experimental endocarditis model.",
+      "titleKo": "메티실린·반코마이신 내성 Staphylococcus epidermidis에 대한 답토마이신+세프타롤린 (실험적 심내막염 모델)",
+      "summaryKo": {
+        "purpose": "내성 S. epidermidis에 대한 답토마이신+세프타롤린 병용 활성 평가",
+        "design": "시험관 내 검사와 토끼 실험적 심내막염 모델",
+        "result": "병용요법이 단독요법보다 판막 세균 밀도를 유의하게 더 감소"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43226101/",
+      "doi": "10.1093/jac/dkag430",
+      "detailKo": "목적: 메티실린·반코마이신 내성 Staphylococcus epidermidis 심내막염에서 답토마이신+세프타롤린 병용의 효과를 평가했다.\n방법: 임상 분리주 6주를 시험관 내에서 검사하고, 토끼 실험적 심내막염 모델에서 사람과 유사한 약동학 용량으로 48시간 단독·병용 치료를 비교했다.\n결과: 병용요법은 표준 접종량에서 6주 모두, 고접종량에서 5주에서 상승·살균 효과를 보였다. 토끼 모델에서도 증식체 세균 밀도를 단독요법보다 유의하게 줄였고, 답토마이신 내성 돌연변이는 나오지 않았다.\n의의: 치료가 어려운 S. epidermidis 심내막염에서 병용요법을 뒷받침하는 전임상 근거다. 임상 적용은 사람 자료가 필요하다."
+    },
+    {
+      "pmid": "43225572",
+      "journal": "Open Forum Infect Dis",
+      "pubDate": "2026-12-21",
+      "titleEn": "Clinical Characteristics and Outcomes of Patients With 16S Ribosomal RNA-Positive and Culture-Negative Infective Endocarditis.",
+      "titleKo": "16S rRNA 양성·배양 음성 감염성 심내막염 환자의 특성과 결과",
+      "summaryKo": {
+        "purpose": "16S rRNA 양성·배양 음성 감염성 심내막염의 특성과 임상 영향 비교",
+        "design": "판막 치환 환자 358명 후향 분석(2014–2023)",
+        "result": "배양 음성·PCR 양성 33%, PCR 결과로 57건에서 항생제 조정"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225572/",
+      "doi": "10.1093/ofid/ofag810",
+      "detailKo": "목적: 배양 음성 감염성 심내막염에서 판막 16S rRNA PCR 양성인 환자의 특성과 결과를 비교했다.\n방법: 2014–2023년 판막 치환 환자 358명을 판막배양·PCR 결과로 세 군으로 나눠 후향 분석했다.\n결과: 배양 양성이 55%, 배양 음성·PCR 양성이 33%, 둘 다 음성이 11%였다. PCR 양성군은 연쇄구균과 Bartonella가 상대적으로 많았고, 42%는 혈액배양도 음성이었다. PCR 결과로 57건에서 항생제가 조정됐다(감량 41건, 계열 변경 21건; 초록 수치 그대로).\n의의: 16S PCR은 배양이 놓치는 병원체를 찾아 표적 치료를 가능하게 한다."
+    },
+    {
+      "pmid": "43213308",
+      "journal": "J Infect Dis",
+      "pubDate": "2026-12-18",
+      "titleEn": "Impact of tongue swab testing on clinically diagnosed and false-positive tuberculosis in high-burden countries: a model-based analysis.",
+      "titleKo": "혀 면봉 검사가 임상 진단·위양성 결핵에 미치는 영향 (고부담 국가 모델 분석)",
+      "summaryKo": {
+        "purpose": "혀 면봉 검사가 임상 진단·위양성 결핵을 줄이는지 추정",
+        "design": "고부담 4개국 1차의료 확률적 의사결정 모델",
+        "result": "임상 진단 40%→26%, 위양성 진단 38%→30%로 감소 추정"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43213308/",
+      "doi": "10.1093/infdis/jiag599",
+      "detailKo": "목적: 객담을 내기 어려운 사람에게 혀 면봉 검사를 추가하면 임상 진단과 위양성 결핵 진단이 줄어드는지 추정했다.\n방법: 우간다·필리핀·베트남·잠비아 일차의료기관을 대상으로 확률적 의사결정분석 모델을 만들었다. 객담 Xpert Ultra 단독과 혀 면봉(MiniDock MTB) 병행을 비교했다.\n결과: 임상 진단은 전체 진단의 40%에서 26%로 줄었고(상대 감소 34%), 세균학적 확진은 16% 늘었다. 위양성 진단은 38%에서 30%로 줄었다(상대 감소 22%). 효과 크기는 국가마다 달랐다.\n의의: 혀 면봉 검사는 확진율을 높이는 데 그치지 않고 과잉 진단을 줄일 수 있다. 새 진단법 평가는 이런 하류 효과까지 봐야 한다."
+    }
+  ]
+}
