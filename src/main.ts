@@ -15,11 +15,10 @@
 //
 // Detail requests are persisted in the phone webview's localStorage
 // (key below) as a queue of {pmid, title, journal, requestedAt, status}.
-// If DETAIL_REQUEST_ENDPOINT is set, each request/cancel is also POSTed
-// there as JSON; failures leave the item queued locally. With the default
-// empty endpoint nothing leaves the phone: Muse's daily check (or a future
-// backend) reads the exported queue and delivers the detailed Korean
-// summary in chat. In the webview console, `exportDetailRequests()`
+// Each new request is also POSTed as JSON text to a private ntfy.sh
+// topic; Muse polls that topic periodically and delivers detailed
+// Korean summaries of starred articles in chat. Failures leave the
+// item queued locally. In the webview console, `exportDetailRequests()`
 // returns the queue as a JSON string for manual handoff.
 //
 // Data is bundled from src/data/articles.json, generated from the sample
@@ -59,9 +58,9 @@ interface DetailRequest {
   status: 'queued' | 'sent'
 }
 
-// Set to a backend URL to POST detail requests as they happen.
-// Empty (default): requests stay in the local queue only.
-const DETAIL_REQUEST_ENDPOINT = ''
+// ntfy.sh topic Muse polls for detail requests. The topic name is in
+// the public bundle by necessity; payloads carry only PMID/title/journal.
+const DETAIL_REQUEST_ENDPOINT = 'https://ntfy.envs.net/even-journal-1bc7edcc6dd0f53839344f88'
 const STORAGE_KEY = 'even-journal-detail-requests-v1'
 
 const articles = data.articles as Article[]
@@ -101,10 +100,12 @@ function isRequested(pmid: string): boolean {
 async function postToEndpoint(payload: Record<string, unknown>): Promise<boolean> {
   if (!DETAIL_REQUEST_ENDPOINT) return false
   try {
+    // ntfy.sh accepts a plain-text body; send JSON as text so the
+    // request stays a CORS-simple request (no preflight).
     const res = await fetch(DETAIL_REQUEST_ENDPOINT, {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(payload),
+      keepalive: true,
     })
     return res.ok
   } catch {
@@ -136,6 +137,18 @@ async function toggleDetailRequest(article: Article): Promise<void> {
     saveRequests(requests)
   }
 }
+
+// Resend any locally queued requests that never reached ntfy.
+void (async () => {
+  for (const r of requests.filter((x) => x.status === 'queued')) {
+    if (await postToEndpoint({ action: 'request', ...r })) {
+      requests = requests.map((x) =>
+        x.pmid === r.pmid ? { ...x, status: 'sent' as const } : x,
+      )
+      saveRequests(requests)
+    }
+  }
+})()
 
 // Manual queue export for the prototype (webview console / future bridge).
 ;(window as unknown as Record<string, unknown>).exportDetailRequests = () =>
