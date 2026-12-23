@@ -1,16 +1,17 @@
 {
   "package_id": "com.erinus00.journalalert",
   "name": "감염 저널",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "edition": "202601",
   "min_sdk_version": "0.0.16",
   "entrypoint": "index.html",
   "permissions": [
     {
       "name": "network",
-      "desc": "자세히 정리 요청한 논문(PMID)을 Muse에게 전달합니다.",
+      "desc": "최신 논문 목록을 가져오고, 자세히 정리 요청한 논문(PMID)을 Muse에게 전달합니다.",
       "whitelist": [
-        "https://ntfy.envs.net"
+        "https://ntfy.envs.net",
+        "https://erinus00.github.io"
       ]
     }
   ],
