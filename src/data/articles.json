@@ -1,0 +1,174 @@
+{
+  "generatedAt": "2026-12-23",
+  "source": "PubMed E-utilities, edat 2026-12-17..2026-12-23",
+  "articles": [
+    {
+      "pmid": "43216595",
+      "journal": "Lancet Infect Dis",
+      "pubDate": "2026-12-18",
+      "titleEn": "Global mortality associated with 101 pathogens, 1990-2023: a systematic analysis for the Global Burden of Disease Study 2023.",
+      "titleKo": "101개 병원체 관련 전 세계 사망, 1990–2023 (GBD 2023 체계적 분석)",
+      "summaryKo": {
+        "purpose": "101개 병원체 관련 사망 부담과 34년간 변화 추정",
+        "design": "GBD 2023·GRAM 자료 기반 모델링 분석, 204개국",
+        "result": "2023년 사망 1,830만 명으로 1990년보다 감소, 1위는 황색포도알균(157만 명)"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43216595/",
+      "doi": "10.1016/S1473-3099(26)00583-9"
+    },
+    {
+      "pmid": "43205426",
+      "journal": "Lancet Infect Dis",
+      "pubDate": "2026-12-17",
+      "titleEn": "Infectious keratitis: a comprehensive review.",
+      "titleKo": "감염성 각막염: 종합 리뷰",
+      "summaryKo": {
+        "purpose": "감염성 각막염의 진단·치료와 새 접근 정리",
+        "design": "종합 리뷰",
+        "result": "조기 진단·치료가 시력 보존의 핵심, NGS·AI·항균 펩타이드 등 새 방향 제시"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43205426/",
+      "doi": "10.1016/S1473-3099(26)00476-7"
+    },
+    {
+      "pmid": "43226664",
+      "journal": "Clin Infect Dis",
+      "pubDate": "2026-12-22",
+      "titleEn": "Household Infection Risk Associated With Asymptomatic Pulmonary Tuberculosis in Japan: A Cohort Study.",
+      "titleKo": "무증상 폐결핵과 가구 내 감염 위험 (일본 코호트)",
+      "summaryKo": {
+        "purpose": "무증상 폐결핵의 가구 내 감염 위험 정량화",
+        "design": "일본 접촉자 조사·감시자료 연계 코호트, 지표환자 3,200명",
+        "result": "도말 양성이면 가구 접촉자 IGRA 양성 PR 2.23, 도말 음성이면 뚜렷한 증가 없음"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43226664/",
+      "doi": "10.1093/cid/ciag749"
+    },
+    {
+      "pmid": "43203130",
+      "journal": "Clin Infect Dis",
+      "pubDate": "2026-12-17",
+      "titleEn": "Does Universal Chlorhexidine Bathing Plus Targeted Nasal Decolonization Reduce Multidrug-Resistant Organisms in General Medical and Surgical Units? Reanalysis of the ABATE Infection Trial With Improved Statistical Methods.",
+      "titleKo": "보편적 클로르헥시딘 목욕 + 표적 비강 탈집락화와 다제내성균 (ABATE 재분석)",
+      "summaryKo": {
+        "purpose": "클로르헥시딘 목욕+표적 비강 탈집락화의 다제내성균 감소 효과 재평가",
+        "design": "ABATE 감염시험 재분석, 개선된 통계 방법 적용",
+        "result": "다제내성균 임상 배양 11.1% 감소, 기구 보유 환자 혈류감염 28.3% 감소(사후분석)"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43203130/",
+      "doi": "10.1093/cid/ciag743"
+    },
+    {
+      "pmid": "43223452",
+      "journal": "Clin Microbiol Infect",
+      "pubDate": "2026-12-21",
+      "titleEn": "Rapid diagnostic tests for bacterial infections: what evidence supports routine use? A systematic review and meta-analysis.",
+      "titleKo": "세균 감염 신속진단검사, 일상 사용을 뒷받침하는 근거는? (체계적 문헌고찰·메타분석)",
+      "summaryKo": {
+        "purpose": "세균 감염 신속진단검사가 환자 중요 결과를 개선하는지 평가",
+        "design": "체계적 문헌고찰·메타분석, 43개 연구 26,068명",
+        "result": "사망 등 환자 중요 결과 개선과 연관 없음"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43223452/",
+      "doi": "10.1016/j.cmi.2026.12.016"
+    },
+    {
+      "pmid": "43211831",
+      "journal": "Clin Microbiol Infect",
+      "pubDate": "2026-12-18",
+      "titleEn": "Combining arbidol (umifenovir) with oseltamivir in patients with respiratory failure caused by severe influenza (STAR): a randomized, double-blind, placebo-controlled trial.",
+      "titleKo": "중증 인플루엔자 호흡부전에서 아르비돌+오셀타미비르 병용 (STAR 무작위시험)",
+      "summaryKo": {
+        "purpose": "중증 인플루엔자에서 아르비돌 병용 효과 평가",
+        "design": "다기관 이중맹검 위약대조 무작위시험, 200명",
+        "result": "임상 호전까지 중앙값 11일 vs 10일로 유의한 단축 없음"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43211831/",
+      "doi": "10.1016/j.cmi.2026.11.043"
+    },
+    {
+      "pmid": "43226695",
+      "journal": "Infect Control Hosp Epidemiol",
+      "pubDate": "2026-12-22",
+      "titleEn": "Enhancements to clinical decision support for optimized Clostridioides difficile testing: a pragmatic randomized trial.",
+      "titleKo": "Clostridioides difficile 검사 최적화를 위한 임상 의사결정지원 강화 (실용적 무작위시험)",
+      "summaryKo": {
+        "purpose": "C. difficile 검사 적절성을 높이는 EHR 의사결정지원 강화 효과 평가",
+        "design": "9개 병원 실용적 무작위시험",
+        "result": "기존 알림보다 적절한 검사를 늘리지 못함"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43226695/",
+      "doi": "10.1017/ice.2026.10626"
+    },
+    {
+      "pmid": "43207553",
+      "journal": "Infect Control Hosp Epidemiol",
+      "pubDate": "2026-12-18",
+      "titleEn": "Persistent multi-facility Candida auris transmission with concurrent Clade I and Clade III clusters despite layered containment measures.",
+      "titleKo": "다층 차단 조치에도 지속된 다기관 Candida auris 전파 (Clade I·III 동시 유행)",
+      "summaryKo": {
+        "purpose": "다기관 Candida auris 지속 전파의 역학과 지속 요인 조사",
+        "design": "유행 조사·전장유전체 분석·내포 환자-대조 분석, 129명",
+        "result": "부적절한 항생제 사용일이 하루 늘 때마다 양성 오즈 34% 증가"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43207553/",
+      "doi": "10.1017/ice.2026.10632"
+    },
+    {
+      "pmid": "43228297",
+      "journal": "Am J Infect Control",
+      "pubDate": "2026-12-22",
+      "titleEn": "Culture-Positive Endotracheal Aspirates Frequently Do Not Meet Surveillance Criteria for Ventilator-Associated Pneumonia: A Five-Year Pediatric Intensive Care Cohort.",
+      "titleKo": "배양 양성 기관흡인액이 인공호흡기 관련 폐렴 감시 기준을 충족하지 못하는 경우 (소아중환자 5년 코호트)",
+      "summaryKo": {
+        "purpose": "배양 양성 기관흡인액이 VAP 감시 기준과 얼마나 일치하는지 정량화",
+        "design": "소아중환자실 후향 코호트, 189명(2017–2021)",
+        "result": "배양 양성의 33.3%만 CDC/NHSN VAP 기준 충족"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43228297/",
+      "doi": "10.1016/j.ajic.2026.12.012"
+    },
+    {
+      "pmid": "43226101",
+      "journal": "J Antimicrob Chemother",
+      "pubDate": "2026-12-03",
+      "titleEn": "In vitro and in vivo activity of daptomycin plus ceftaroline against methicillin- and vancomycin-resistant Staphylococcus epidermidis strains: insights from an experimental endocarditis model.",
+      "titleKo": "메티실린·반코마이신 내성 Staphylococcus epidermidis에 대한 답토마이신+세프타롤린 (실험적 심내막염 모델)",
+      "summaryKo": {
+        "purpose": "내성 S. epidermidis에 대한 답토마이신+세프타롤린 병용 활성 평가",
+        "design": "시험관 내 검사와 토끼 실험적 심내막염 모델",
+        "result": "병용요법이 단독요법보다 판막 세균 밀도를 유의하게 더 감소"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43226101/",
+      "doi": "10.1093/jac/dkag430"
+    },
+    {
+      "pmid": "43225572",
+      "journal": "Open Forum Infect Dis",
+      "pubDate": "2026-12-21",
+      "titleEn": "Clinical Characteristics and Outcomes of Patients With 16S Ribosomal RNA-Positive and Culture-Negative Infective Endocarditis.",
+      "titleKo": "16S rRNA 양성·배양 음성 감염성 심내막염 환자의 특성과 결과",
+      "summaryKo": {
+        "purpose": "16S rRNA 양성·배양 음성 감염성 심내막염의 특성과 임상 영향 비교",
+        "design": "판막 치환 환자 358명 후향 분석(2014–2023)",
+        "result": "배양 음성·PCR 양성 33%, PCR 결과로 57건에서 항생제 조정"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225572/",
+      "doi": "10.1093/ofid/ofag810"
+    },
+    {
+      "pmid": "43213308",
+      "journal": "J Infect Dis",
+      "pubDate": "2026-12-18",
+      "titleEn": "Impact of tongue swab testing on clinically diagnosed and false-positive tuberculosis in high-burden countries: a model-based analysis.",
+      "titleKo": "혀 면봉 검사가 임상 진단·위양성 결핵에 미치는 영향 (고부담 국가 모델 분석)",
+      "summaryKo": {
+        "purpose": "혀 면봉 검사가 임상 진단·위양성 결핵을 줄이는지 추정",
+        "design": "고부담 4개국 1차의료 확률적 의사결정 모델",
+        "result": "임상 진단 40%→26%, 위양성 진단 38%→30%로 감소 추정"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43213308/",
+      "doi": "10.1093/infdis/jiag599"
+    }
+  ]
+}
