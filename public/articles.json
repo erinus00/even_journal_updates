@@ -1,7 +1,52 @@
 {
-  "generatedAt": "2026-12-25",
-  "source": "PubMed E-utilities, daily check 2026-12-25 (edat 2026-12-21..2026-12-24)",
+  "generatedAt": "2026-12-26",
+  "source": "PubMed E-utilities, daily check 2026-12-26 (edat 2026-12-22..2026-12-25)",
   "articles": [
+    {
+      "pmid": "43241295",
+      "journal": "J Infect Dis",
+      "pubDate": "2026-12-25",
+      "titleEn": "Integrated Longitudinal Assessment of Therapeutic Response Reveals Persistent Biomarker Abnormalities Despite Standard Multidrug Therapy in Patients at the Lepromatous End of the Ridley-Jopling Spectrum.",
+      "titleKo": "Ridley-Jopling 스펙트럼의 나종형 쪽 환자에서 표준 다제요법 후에도 지속되는 바이오마커 이상: 치료 반응의 통합 종단 평가",
+      "summaryKo": {
+        "purpose": "고정기간 다제요법(MDT) 완료가 생물학적 해소와 일치하는지, 나종형 한센병에서 보완적 검사 바이오마커들의 종단 동역학 평가",
+        "design": "나종형 한센병 환자 46명, 표준 24회 MDT. 진단 시·12회·24회 시점에 피부도말 세균지수(SBI), 조직병리 세균지수(HBI), RLEP-qPCR, anti-PGL-I IgM ELISA 측정",
+        "result": "세균 DNA는 12회까지 피부생검 >90%, 도말 >98% 감소해 24회에 >98%·>99% 감소. 반면 HBI 중앙값은 6.0→5.0→3.0으로 치료 완료 시에도 조직 내 항산성 물질 잔존. 항체 역가는 24회에 48.8% 감소, 2년차에는 정체(P=.069)"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43241295/",
+      "doi": "10.1093/infdis/jiag609",
+      "detailKo": "목적: 고정기간 다제요법(MDT) 완료가 생물학적 해소와 일치하는지, 나종형 한센병에서 보완적 검사 바이오마커들의 종단 동역학 평가.\n방법: 나종형 한센병 환자 46명, 표준 24회 MDT. 진단 시·12회·24회 시점에 피부도말 세균지수(SBI), 조직병리 세균지수(HBI), RLEP-qPCR, anti-PGL-I IgM ELISA 측정.\n결과: 세균 DNA는 12회까지 피부생검 >90%, 도말 >98% 감소해 24회에 >98%·>99% 감소. 반면 HBI 중앙값은 6.0→5.0→3.0으로 치료 완료 시에도 조직 내 항산성 물질이 남았다. 항체 역가는 24회에 48.8% 감소했고 2년차에는 정체됐다(P=.069).\n의의: 운영상 치료 완료와 병원체 제거는 분리되어 있어, 잔존 조직 저장소나 정체된 혈청학을 오해하지 않으려면 다차원 모니터링이 필요하다는 결론이다."
+    },
+    {
+      "pmid": "43241294",
+      "journal": "J Infect Dis",
+      "pubDate": "2026-12-25",
+      "titleEn": "Epidemiology and Financial Cost of Public Swimming Pool-Associated Cryptosporidiosis Outbreaks in Australia.",
+      "titleKo": "호주 공공 수영장 관련 크립토스포리디움증 유행의 역학과 재정 비용",
+      "summaryKo": {
+        "purpose": "호주 공공 수영장 관련 크립토스포리디움증 유행의 역학을 기술하고 빅토리아주의 재정 비용 추정 (2024년 신고 건수는 2001년 신고 시작 이후 최고)",
+        "design": "OzFoodNet 전국 유행 감시자료(2001–2024)와 빅토리아주 사례자료(2019–2024)로 다른 원인의 유행과 빈도·규모·기간·입원 비교, 2024년 빅토리아주 비용 추정",
+        "result": "공공 수영장이 호주 유행의 88%, 빅토리아주 유행의 96%를 차지했고 2024년에 최다 발생. 빅토리아주에서는 규모 3배, 기간은 빅토리아주 3배·전국 2배 길었으며 어린이가 과대표됨. 전국 입원율 5%, 2024년 빅토리아주 비용은 미화 520만 달러로 추정"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43241294/",
+      "doi": "10.1093/infdis/jiag608",
+      "detailKo": "목적: 호주 공공 수영장 관련 크립토스포리디움증 유행의 역학을 기술하고 빅토리아주의 재정 비용 추정. 2024년 신고 건수는 2001년 신고 시작 이후 최고였다.\n방법: OzFoodNet 전국 유행 감시자료(2001–2024)와 빅토리아주 사례자료(2019–2024)로 다른 원인의 유행과 빈도·규모·기간·입원을 비교하고 2024년 빅토리아주 비용을 추정.\n결과: 공공 수영장이 호주 유행의 88%, 빅토리아주 유행의 96%를 차지했고 2024년에 최다 발생했다. 연간 수영장 유행 수와 사례 수는 전국 신고 건수와 상관했다. 빅토리아주에서는 규모가 3배, 기간은 빅토리아주 3배·전국 2배 길었고 어린이가 과대표됐다. 전국 입원율 5%, 2024년 빅토리아주 비용은 미화 520만 달러로 추정됐다.\n의의: 재발·규모·기간·어린이 부담과 재정 부담을 근거로 공공 수영장의 미생물 안전 개선이 필요하다는 결론이다."
+    },
+    {
+      "pmid": "43240891",
+      "journal": "Clin Microbiol Infect",
+      "pubDate": "2026-12-24",
+      "titleEn": "Antimicrobial resistance in Bacteroides fragilis: International surveillance of invasive clinical isolates, 2024 (ReSuBacfrag 2024).",
+      "titleKo": "Bacteroides fragilis의 항균제 내성: 2024년 침습성 임상 분리주의 국제 감시 (ReSuBacfrag 2024)",
+      "summaryKo": {
+        "purpose": "혐기성 세균은 체계적 항균제 내성 감시가 부족해, 표준화된 방법으로 넓은 지역의 침습성 B. fragilis 분리주 내성 데이터 확보",
+        "design": "전 세계 임상미생물 검사실이 2024년 혈액배양·뇌척수액 분리주를 기여, EUCAST 혐기성 디스크확산법으로 임상 관련 항균제 4종 감수성 검사",
+        "result": "24개국 138개 기관에서 중복 제외 1,552주(혈액배양 1,551주, 뇌척수액 1주). 내성률은 피페라실린-타조박탐 9.7%, 메로페넴 14.4%, 클린다마이신 22.4%, 메트로니다졸 2.9%. 2개 이상 항균제 동시 내성 10.0%"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43240891/",
+      "doi": "10.1016/j.cmi.2026.12.006",
+      "detailKo": "목적: 혐기성 세균은 체계적 항균제 내성 감시가 부족해, 표준화된 방법으로 넓은 지역의 침습성 B. fragilis 분리주 내성 데이터를 확보하려 했다.\n방법: 전 세계 임상미생물 검사실이 2024년 혈액배양·뇌척수액 분리주를 기여했고, EUCAST 혐기성 디스크확산법으로 임상 관련 항균제 4종 감수성을 검사했다.\n결과: 24개국 138개 기관에서 중복 제외 1,552주(혈액배양 1,551주, 뇌척수액 1주)를 얻었다. 내성률은 피페라실린-타조박탐 9.7%, 메로페넴 14.4%, 클린다마이신 22.4%, 메트로니다졸 2.9%였고, 2개 이상 항균제 동시 내성은 10.0%, B. fragilis 혈액배양 양성률은 0.7%로 추정됐다.\n의의: 학계 주도 대규모 표준화 감시가 가능함을 보인 연구로, 내성률은 최근 문헌과 비슷했으나 보고 간 방법 비교가능성은 제한적이다. 혐기성 세균 내성 감시 공백을 줄여야 한다는 결론이다."
+    },
     {
       "pmid": "43239683",
       "journal": "J Infect Dis",
@@ -256,51 +301,6 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43226695/",
       "doi": "10.1017/ice.2026.10626",
       "detailKo": "목적: C. difficile 과잉 검사를 줄이기 위해 전자의무기록 임상결정의사결정지원(CDS)을 강화하면 검사 적정성이 좋아지는지 평가했다.\n방법: 9개 병원을 실용적 무작위시험으로 나눠, 설사 CDS 오더셋(중재)과 기존 경고 알림(대조)을 비교했다. 적정 검사는 24시간 내 묽은 변 3회 이상, 대장염 증상 1개 이상, 완하제 중단 48시간 이상으로 정의했다.\n결과: 적정 검사의 오즈비는 0.77로 개선이 없었고, 검사율과 병원발생 CDI율도 유의한 차이가 없었다.\n의의: 오더셋 형태의 CDS 강화만으로는 검사 행태가 바뀌지 않았다. 다른 스튜어드십 전략이 필요하다."
-    },
-    {
-      "pmid": "43207553",
-      "journal": "Infect Control Hosp Epidemiol",
-      "pubDate": "2026-12-18",
-      "titleEn": "Persistent multi-facility Candida auris transmission with concurrent Clade I and Clade III clusters despite layered containment measures.",
-      "titleKo": "다층 차단 조치에도 지속된 다기관 Candida auris 전파 (Clade I·III 동시 유행)",
-      "summaryKo": {
-        "purpose": "다기관 Candida auris 지속 전파의 역학과 지속 요인 조사",
-        "design": "유행 조사·전장유전체 분석·내포 환자-대조 분석, 129명",
-        "result": "부적절한 항생제 사용일이 하루 늘 때마다 양성 오즈 34% 증가"
-      },
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43207553/",
-      "doi": "10.1017/ice.2026.10632",
-      "detailKo": "목적: 여러 시설에 걸친 Candida auris 전파가 왜 지속되는지 기술하고 원인을 분석했다.\n방법: 유병률 조사, 환경 검체, 접촉·병실 추적, 강화 청소, 전용 장비 확대, 전장유전체분석을 시행했다. 소변배양 절차를 바꿔 검출도 높였다.\n결과: 2024년 10월 뉴욕주 첫 Clade III 검출 이후 2026년 7월까지 129명이 영향을 받았고, Clade I과 III 클러스터가 동시에 있었다. 감염 비율 37%, 전체 사망률 29%, 귀속 사망률 3.1%였다. 부적절한 항생제 사용일이 하루 늘 때마다 양성 오즈가 34% 증가했다.\n의의: 시설 간 연결된 전파가 자리 잡으면 통제가 어렵다. 항생제 스튜어드십과 환자 흐름 관리가 예방의 핵심 후보이다."
-    },
-    {
-      "pmid": "43228297",
-      "journal": "Am J Infect Control",
-      "pubDate": "2026-12-22",
-      "titleEn": "Culture-Positive Endotracheal Aspirates Frequently Do Not Meet Surveillance Criteria for Ventilator-Associated Pneumonia: A Five-Year Pediatric Intensive Care Cohort.",
-      "titleKo": "배양 양성 기관흡인액이 인공호흡기 관련 폐렴 감시 기준을 충족하지 못하는 경우 (소아중환자 5년 코호트)",
-      "summaryKo": {
-        "purpose": "배양 양성 기관흡인액이 VAP 감시 기준과 얼마나 일치하는지 정량화",
-        "design": "소아중환자실 후향 코호트, 189명(2017–2021)",
-        "result": "배양 양성의 33.3%만 CDC/NHSN VAP 기준 충족"
-      },
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43228297/",
-      "doi": "10.1016/j.ajic.2026.12.012",
-      "detailKo": "목적: 소아에서 기관흡인물(ETA) 배양 양성이 실제 인공호흡기연관폐렴(VAP) 감시 기준과 얼마나 일치하는지 봤다.\n방법: 이스탄불 소아중환자실 2017–2021년 후향 코호트. 48시간 넘게 인공호흡하고 ETA 배양을 한 1개월–18세 189명을 CDC/NHSN 소아 VAP 기준으로 판정했다.\n결과: 배양 양성은 54명(28.6%), VAP 기준 충족은 18명(9.5%)으로, 양성 배양의 33.3%만 VAP에 해당했다. VAP가 아닌 배양 양성 36명 중 80.6%가 72시간 이상 항생제를 받았다.\n의의: ETA 배양만으로는 집락과 VAP를 구분하기 어렵다. 영상·임상 소견과 함께 해석해야 불필요한 항생제를 줄일 수 있다."
-    },
-    {
-      "pmid": "43225572",
-      "journal": "Open Forum Infect Dis",
-      "pubDate": "2026-12-21",
-      "titleEn": "Clinical Characteristics and Outcomes of Patients With 16S Ribosomal RNA-Positive and Culture-Negative Infective Endocarditis.",
-      "titleKo": "16S rRNA 양성·배양 음성 감염성 심내막염 환자의 특성과 결과",
-      "summaryKo": {
-        "purpose": "16S rRNA 양성·배양 음성 감염성 심내막염의 특성과 임상 영향 비교",
-        "design": "판막 치환 환자 358명 후향 분석(2014–2023)",
-        "result": "배양 음성·PCR 양성 33%, PCR 결과로 57건에서 항생제 조정"
-      },
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43225572/",
-      "doi": "10.1093/ofid/ofag810",
-      "detailKo": "목적: 배양 음성 감염성 심내막염에서 판막 16S rRNA PCR 양성인 환자의 특성과 결과를 비교했다.\n방법: 2014–2023년 판막 치환 환자 358명을 판막배양·PCR 결과로 세 군으로 나눠 후향 분석했다.\n결과: 배양 양성이 55%, 배양 음성·PCR 양성이 33%, 둘 다 음성이 11%였다. PCR 양성군은 연쇄구균과 Bartonella가 상대적으로 많았고, 42%는 혈액배양도 음성이었다. PCR 결과로 57건에서 항생제가 조정됐다(감량 41건, 계열 변경 21건; 초록 수치 그대로).\n의의: 16S PCR은 배양이 놓치는 병원체를 찾아 표적 치료를 가능하게 한다."
     }
   ]
 }
