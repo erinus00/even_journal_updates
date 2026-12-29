@@ -1,7 +1,82 @@
 {
-  "generatedAt": "2026-12-29",
-  "source": "PubMed E-utilities, daily check 2026-12-29 (edat 2026-12-25..2026-12-28)",
+  "generatedAt": "2026-12-30",
+  "source": "PubMed E-utilities, daily check 2026-12-30 (edat 2026-12-26..2026-12-29)",
   "articles": [
+    {
+      "pmid": "43253024",
+      "journal": "J Infect Dis",
+      "pubDate": "2026-12-29",
+      "titleEn": "Hospital transmission of methicillin-resistant Staphylococcus aureus driven by addictive mupA plasmids.",
+      "titleKo": "중독성 mupA 플라스미드가 주도하는 메티실린 내성 황색포도알균의 병원 내 전파",
+      "summaryKo": {
+        "purpose": "PubMed에 초록이 없어 연구 목적을 초록으로 확인할 수 없음",
+        "design": "PubMed에 초록이 없어 연구 형태를 확인할 수 없음",
+        "result": "PubMed에 초록이 없어 결과를 확인할 수 없음. 제목만으로 내용을 추정하지 않음"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43253024/",
+      "doi": "10.1093/infdis/jiag620",
+      "detailKo": "목적: PubMed에 초록이 없어 확인할 수 없습니다.\n방법: PubMed에 초록이 없어 확인할 수 없습니다.\n결과: PubMed에 초록이 없어 확인할 수 없습니다. 제목만으로 내용을 추정하지 않았습니다.\n의의: 원문 확인이 필요합니다."
+    },
+    {
+      "pmid": "43253023",
+      "journal": "J Infect Dis",
+      "pubDate": "2026-12-29",
+      "titleEn": "Establishing a Controlled Human Infection Model with a contemporary Respiratory Syncytial Virus B challenge agent in healthy participants.",
+      "titleKo": "건강한 참가자에서 최신 RSV B형 접종주를 이용한 인체감염모델 확립",
+      "summaryKo": {
+        "purpose": "기존 RSV-A 모델을 보완할 최신 RSV-B 인체감염모델(CHIM)을 만들어 백신·치료제 초기 평가에 쓰려는 것",
+        "design": "네덜란드 개방표지 외래 첫 인체 적용 연구. 18–55세 건강 자원자에게 2021년 분리 RSV-B-I54를 접종하고 목표 감염률 70% 이상을 향해 적응형으로 용량을 증량, 매일 안전성·비강 검체·증상 설문 평가",
+        "result": "10^4 TCID50에서는 3/10명(30%) 감염. 10^5 TCID50에서는 19명 중 14명(74%) 감염, 13명(68%)에서 증상성 질환이 생겼고 안전성 우려는 없었으며 증상 점수는 바이러스혈증과 상관했다"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43253023/",
+      "doi": "10.1093/infdis/jiag628",
+      "detailKo": "목적: RSV 인체감염모델은 주로 2001년 분리 RSV-A/Memphis/37b를 써 왔다. 질병 부담에 크게 기여하는 RSV-B에 대해서도 최신 균주 모델을 만들어 차세대 백신·치료제의 초기 평가 타당도를 높이려 했다.\n방법: 네덜란드에서 개방표지 외래 첫 인체 적용 연구를 했다. 2021년 분리 RSV-B-I54의 GMP 마스터바이러스뱅크를 18–55세 건강 자원자에게 접종했고, 목표 감염률 70% 이상을 향해 적응형 용량 증량을 했다. 매일 안전성 평가와 비강 검체 채취, Jackson 및 WURSS-24 증상 설문을 했다.\n결과: 10^4 TCID50에서는 10명 중 3명(30%)이 감염됐다. 10^5 TCID50에서는 19명 중 14명(74%)이 감염되고 13명(68%)에서 증상성 질환이 나타났으며 안전성 우려는 없었다. 증상 점수는 바이러스혈증과 상관했다.\n의의: 저자들은 기존 RSV-A 모델과 비슷한 평가지표를 제공하는 RSV-B 모델을 확립했다고 결론지었다."
+    },
+    {
+      "pmid": "43250995",
+      "journal": "Clin Microbiol Infect",
+      "pubDate": "2026-12-28",
+      "titleEn": "Contribution of parasitic and microsporidian pathogens among non-viral causes of community-acquired gastroenteritis in adults: a multicentre cross-sectional study in France.",
+      "titleKo": "성인 지역사회획득 위장관염의 비바이러스 원인 중 기생충·미포자충 병원체의 기여: 프랑스 다기관 단면연구",
+      "summaryKo": {
+        "purpose": "세균 검사 위주 진단에서 기생충·미포자충이 얼마나 놓치는지, 설사로 세균 검사를 받는 성인에서 이들의 유병률을 확인",
+        "design": "2025년 프랑스 다기관 단면연구. 지역사회 성인 4,422명의 대변을 세균 다중 PCR 후 Cryptosporidium, Giardia, Entamoeba, Enterocytozoon, Encephalitozoon 실시간 PCR로 검사",
+        "result": "병원체 검출 10.3%(456/4,422), 세균 7.0%, 기생충·미포자충 3.5%로 기생충 검사를 더하면 진단 수율이 거의 50% 늘었다. Campylobacter 5.3%, Cryptosporidium과 Giardia 각 1.2%, Enterocytozoon bieneusi 0.9%. 증상만으로는 원인 구분이 어려웠다"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43250995/",
+      "doi": "10.1016/j.cmi.2026.12.025",
+      "detailKo": "목적: 고소득국 지역사회 감염성 위장관염 진단은 주로 세균을 겨냥해 기생충·미포자충의 기여를 과소평가할 수 있다. 설사로 세균 검사를 받는 성인에서 장내 단세포 기생충과 미포자충의 유병률을 확인하려 했다.\n방법: 2025년 프랑스 다기관 단면연구로, 일상 진료에서 대변 세균 검사를 받은 지역사회 성인 4,422명을 포함했다. Campylobacter, Salmonella, EIEC/Shigella, Yersinia enterocolitica, Vibrio 다중 PCR 뒤 Cryptosporidium, Giardia intestinalis, Entamoeba histolytica, Enterocytozoon bieneusi, Encephalitozoon spp. 실시간 PCR을 했다.\n결과: 병원체는 10.3%(456/4,422)에서 검출됐고 세균 7.0%(308명), 기생충·미포자충 3.5%(152명), 동시 검출은 4명이었다. 기생충 검사를 더하면 진단 수율이 거의 50% 증가했다. Campylobacter 5.3%, Cryptosporidium과 Giardia 각 1.2%, E. bieneusi 0.9%였고 미포자충 전체는 거의 1%였다. 증상만으로는 세균성과 기생충·미포자충성을 안정적으로 구분할 수 없었다.\n의의: 저자들은 지역 역학에 따라 기생충·미포자충을 감염성 위장관염 1차 다중진단 패널에 일찍 포함할 것을 지지한다고 했다."
+    },
+    {
+      "pmid": "43250993",
+      "journal": "Clin Microbiol Infect",
+      "pubDate": "2026-12-28",
+      "titleEn": "Antibiotic treatment for 5 versus 7 days in community-acquired pneumonia: A randomised non-inferiority trial.",
+      "titleKo": "지역사회획득 폐렴에서 항생제 5일 대 7일 치료: 무작위 비열등성 시험",
+      "summaryKo": {
+        "purpose": "조기 임상 안정에 도달한 지역사회획득 폐렴 입원 성인에서 항생제 5일이 7일 이상보다 사망 측면에서 비열등한지 확인",
+        "design": "다기관 개방표지 무작위 비열등성 시험(NCT04089787). 방사선 확진 폐렴으로 입원해 치료 시작 3–5일 내 안정된 성인을 5일군과 7일 이상군에 1:1 배정. 면역억제, 폐외 감염, 합병 폐렴, 중환자실 필요 환자는 제외. 1차 결과는 90일 전체 사망률 절대위험차, 비열등성 한계 6%포인트",
+        "result": "395명 무작위 배정, ITT 393명. 중앙 연령 75세. 90일 사망은 5일군 3.1%(6/196), 7일 이상군 2.0%(4/197), 위험차 1.1%포인트(95% CI −2.0~4.1)로 비열등성 한계 안이었다. 순응도 이탈은 5일군에서 더 많았다(22% 대 7%)"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43250993/",
+      "doi": "10.1016/j.cmi.2026.12.024",
+      "detailKo": "목적: 조기 임상 안정에 도달한 지역사회획득 폐렴 입원 성인에서 항생제 5일 치료가 7일 이상 치료보다 사망 측면에서 비열등한지 확인하려 했다.\n방법: 다기관 개방표지 무작위 비열등성 시험(NCT04089787)으로, 방사선학적으로 확진된 폐렴으로 입원해 치료 시작 3–5일 안에 임상 안정에 도달한 성인을 5일군과 7일 이상군에 1:1 배정했다. 면역억제, 폐외 감염, 합병 폐렴, 중환자실 치료가 필요한 환자는 제외했다. 1차 결과는 90일 전체 사망률의 절대위험차였고 비열등성 한계는 6%포인트였다.\n결과: 2019–2024년 395명이 배정됐고 ITT 분석은 393명, 중앙 연령 75세, 여성 54%였다. 실제 항생제 기간 중앙값은 5.0일과 7.1일이었다. 90일 사망은 5일군 3.1%(6/196), 7일 이상군 2.0%(4/197)였고 위험차는 1.1%포인트(95% CI −2.0~4.1)로 상한이 비열등성 한계보다 낮았다. 순응도 이탈은 5일군 22%, 대조군 7%였고, 5일군의 15%는 7일 이상 치료받았다.\n의의: 저자들은 이 환자군에서 임상 안정 기준을 이용해 항생제 기간을 정하는 방식을 지지한다고 결론지었다."
+    },
+    {
+      "pmid": "43250992",
+      "journal": "Clin Microbiol Infect",
+      "pubDate": "2026-12-28",
+      "titleEn": "Early antibiotic therapy targeting the colonizing organism in carbapenem-resistant Enterobacterales rectal carriers with infection: a target trial emulation.",
+      "titleKo": "카바페넴 내성 장내세균 직장 보균자에게 감염 시 집락균을 겨냥한 조기 항생제 치료: 표적시험 모방 연구",
+      "summaryKo": {
+        "purpose": "직장 CRE 보균자가 감염 징후를 보일 때 집락균을 겨냥한 조기 항생제(EAT-CRE)가 임상 결과에 미치는 영향 평가",
+        "design": "이탈리아 피사 대학병원 2023년 1월–2025년 12월 전향 코호트를 표적시험 모방으로 분석. 감염 징후·증상 발생을 시간 0으로 삼고 cloning-censoring-weighting(IPCW)으로 불멸시간 편향과 교란을 보정. 1차 결과 30일 사망",
+        "result": "직장 보균자 1,040명 중 30%가 집락균에 의한 감염 발생. 보정 후 EAT-CRE군의 30일 사망 위험차는 −9%포인트(95% CI −12.8~−5.3), 사망 1건 예방 NNT 11, 패혈성 쇼크에서는 NNT 6. 폐렴·복강내 감염 하위군에서는 일관되지 않았다"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43250992/",
+      "doi": "10.1016/j.cmi.2026.12.023",
+      "detailKo": "목적: 카바페넴 내성 장내세균(CRE) 직장 보균자가 감염을 일으켰을 때 집락균을 겨냥한 조기 항생제 치료(EAT-CRE)의 임상 영향을 평가하려 했다.\n방법: 이탈리아 피사 대학병원에 2023년 1월부터 2025년 12월까지 입원한, 직장 CRE 집락이 문서화된 연속 성인 중 감염 징후·증상이 생긴 환자를 전향 코호트로 모아 표적시험 모방 틀을 적용했다. 감염 징후·증상 발생을 시간 0으로 하고 cloning-censoring-weighting(IPCW)으로 불멸시간 편향과 교란 요인을 보정했다. 1차 결과는 30일 사망이었다.\n결과: 적격한 직장 보균자 1,040명 중 312명(30%)은 집락균에 의한 감염이 생겼고 728명(70%)은 그렇지 않았다. 비보정 30일 사망은 EAT-CRE군 20.6%, 대조군 28.2%였다. IPCW 가중 분석에서 위험차는 −9%포인트(95% CI −12.8~−5.3, p<0.001)였고, 30일 사망 1건 예방에 필요한 치료 인원은 전체 11명, 패혈성 쇼크 환자에서는 6명이었다. 폐렴과 복강내 감염 하위군을 제외하면 결과는 일관됐다.\n의의: 저자들은 감염 징후 발생 시 장내 집락 CRE를 겨냥한 조기 치료가 30일 사망 감소와 관련됐으며, 이 전략을 쓰려면 신속한 단계적 축소(de-escalation)가 필수라고 했다."
+    },
     {
       "pmid": "43244266",
       "journal": "Infect Control Hosp Epidemiol",
@@ -226,81 +301,6 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43231637/",
       "doi": "10.1093/infdis/jiag615",
       "detailKo": "목적: 아르헨티나 출혈열의 원인인 후닌바이러스에 대해, 반감기를 늘린 단클론항체 hu199LA가 예방 효과가 있는지 평가했다.\n방법: 비인간 영장류 모델에서 감염 1개월 전에 hu199LA 5 mg/kg 또는 15 mg/kg을 한 번 정맥투여한 뒤 바이러스에 노출시켰다.\n결과: 두 용량 모두 치명적 감염으로부터 100% 보호했다. 치료받은 동물에서는 임상질환이 나타나지 않았으나, 감염 후 일시적인 혈액학적 이상은 관찰됐다.\n의의: 단회 투여로 한 달 뒤 감염까지 완전 보호가 가능해, 후닌바이러스에 대한 지속형 의료대응수단으로 추가 개발할 근거가 된다. 다만 초록에 동물 수 등 세부 정보는 제시되지 않았다."
-    },
-    {
-      "pmid": "43231185",
-      "journal": "J Infect Dis",
-      "pubDate": "2026-12-23",
-      "titleEn": "Preclinical Assessment of Phage K Therapy Strategies for Methicillin-Resistant Staphylococcus epidermidis Foreign Body-Associated Osteomyelitis Managed with Revision Surgery in Rats.",
-      "titleKo": "메티실린 내성 표피포도알균 이물 관련 골수염에서 파지 K 치료 전략 (쥐 모델)",
-      "summaryKo": {
-        "purpose": "이물 관련 골수염에서 국소 파지 K 단독·반코마이신 병용 전략 평가",
-        "design": "메티실린 내성 표피포도알균 감염 쥐 53마리, 재수술 후 3주간 치료",
-        "result": "파지+반코마이신 병용 시 경골 세균부담 2.1 log10 CFU/g 감소, 치료 관련 독성 없음"
-      },
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43231185/",
-      "doi": "10.1093/infdis/jiag611",
-      "detailKo": "목적: 이물 관련 골수염에서 항생제 보조치료로 쓰는 파지 치료의 투여·용량 전략을 정하기 위해, 국소 파지 K 단독과 반코마이신 병용을 평가했다.\n방법: 메티실린 내성 표피포도알균을 묻힌 정형외과 나사와 경골 접종으로 쥐 53마리에 감염을 만들었다. 감염 2주 후 재수술 여부와 나사 침지액(PBS 또는 파지)을 달리하고, 무치료·반코마이신 복강투여·나사 주변 파지 주사·병용을 12시간마다 3주간 시행했다. 나사와 경골의 정량배양, 조직병리, 혈액검사, 혈청 파지 중화활성으로 평가했다.\n결과: 국소 파지와 반코마이신 병용은 무치료에 비해 경골 세균부담을 2.1 log10 CFU/g 줄였다. 치료 관련 독성은 없었으나, 반복 노출로 혈청 파지 중화활성이 늘어 3주차에는 거의 완전 중화에 이르렀다.\n의의: 재수술과 함께 국소 파지를 쓰면 세균부담을 줄일 수 있지만, 중화항체 형성이 장기·반복 치료의 제한이 될 수 있다."
-    },
-    {
-      "pmid": "43216595",
-      "journal": "Lancet Infect Dis",
-      "pubDate": "2026-12-18",
-      "titleEn": "Global mortality associated with 101 pathogens, 1990-2023: a systematic analysis for the Global Burden of Disease Study 2023.",
-      "titleKo": "101개 병원체 관련 전 세계 사망, 1990–2023 (GBD 2023 체계적 분석)",
-      "summaryKo": {
-        "purpose": "101개 병원체 관련 사망 부담과 34년간 변화 추정",
-        "design": "GBD 2023·GRAM 자료 기반 모델링 분석, 204개국",
-        "result": "2023년 사망 1,830만 명으로 1990년보다 감소, 1위는 황색포도알균(157만 명)"
-      },
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43216595/",
-      "doi": "10.1016/S1473-3099(26)00583-9",
-      "detailKo": "목적: 101개 병원체가 일으키는 전 세계 사망 부담을 1990년부터 2023년까지 비교 가능하게 추정하는 것이다.\n방법: GBD 2023과 GRAM 자료를 이용해 204개 국가·지역, 연령군별로 사망과 손실수명연수를 모델링했다. 감염이 원인인 암·간경변 등 만성질환 사망도 원인 병원체에 귀속시켰다.\n결과: 2023년 101개 병원체 관련 사망은 1,830만 명으로 1990년 2,050만 명보다 줄었고, 사망률은 인구 10만 명당 384.5명에서 226.4명으로 떨어졌다. 사망이 가장 많은 병원체는 황색포도알균, 결핵균, 대장균, SARS-CoV-2, 폐렴구균, HIV 순이었다. 홍역·결핵·폐렴구균 사망은 크게 줄었지만 황색포도알균과 HIV 관련 사망은 늘었다.\n의의: 백신으로 막을 수 있는 병원체 사망은 줄고 있으나, 황색포도알균처럼 부담이 커지는 병원체가 있어 우선순위 재설정이 필요하다."
-    },
-    {
-      "pmid": "43226664",
-      "journal": "Clin Infect Dis",
-      "pubDate": "2026-12-22",
-      "titleEn": "Household Infection Risk Associated With Asymptomatic Pulmonary Tuberculosis in Japan: A Cohort Study.",
-      "titleKo": "무증상 폐결핵과 가구 내 감염 위험 (일본 코호트)",
-      "summaryKo": {
-        "purpose": "무증상 폐결핵의 가구 내 감염 위험 정량화",
-        "design": "일본 접촉자 조사·감시자료 연계 코호트, 지표환자 3,200명",
-        "result": "도말 양성이면 가구 접촉자 IGRA 양성 PR 2.23, 도말 음성이면 뚜렷한 증가 없음"
-      },
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43226664/",
-      "doi": "10.1093/cid/ciag749",
-      "detailKo": "목적: 무증상 폐결핵 환자의 가구 접촉자 감염 위험이 얼마나 되는지 정량화했다.\n방법: 일본 2021–2023년 접촉자 조사 기록과 국가 결핵 감시자료를 연계했다. 세균학적으로 확진된 폐결핵 환자 3,200명과 가구 접촉자 7,117명을 분석했고, 감염은 IGRA 양성으로 측정했다.\n결과: 가구 접촉자 IGRA 양성률은 무증상 환자에서 6.1%, 호흡기 증상 환자에서 13.2%였다. 무증상이라도 도말 양성이면 감염 위험이 뚜렷이 높았고(유병비 2.23), 도말 음성이면 저노출 대조군과 차이가 없었다(0.86).\n의의: 무증상 결핵이 모두 저위험은 아니다. 도말 등 세균학적 상태로 전파 위험을 나눠 관리해야 한다."
-    },
-    {
-      "pmid": "43223452",
-      "journal": "Clin Microbiol Infect",
-      "pubDate": "2026-12-21",
-      "titleEn": "Rapid diagnostic tests for bacterial infections: what evidence supports routine use? A systematic review and meta-analysis.",
-      "titleKo": "세균 감염 신속진단검사, 일상 사용을 뒷받침하는 근거는? (체계적 문헌고찰·메타분석)",
-      "summaryKo": {
-        "purpose": "세균 감염 신속진단검사가 환자 중요 결과를 개선하는지 평가",
-        "design": "체계적 문헌고찰·메타분석, 43개 연구 26,068명",
-        "result": "사망 등 환자 중요 결과 개선과 연관 없음"
-      },
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43223452/",
-      "doi": "10.1016/j.cmi.2026.12.016",
-      "detailKo": "목적: 세균 감염에서 신속 미생물 진단검사가 기존 검사보다 환자 중심 결과를 개선하는지 평가했다.\n방법: 체계적 문헌고찰·메타분석으로, 200명 이상, 동시 대조군 또는 보정 분석이 있는 무작위·비교 연구를 모았다. 43개 연구, 혈류감염·폐렴 환자 26,068명이 포함됐다.\n결과: 사망률 차이는 없었고(위험차 0.00), 입원·항생제 부작용·재입원도 뚜렷한 차이가 없었다. 중증 감염만 대상으로 한 연구는 적어, 부적절한 경험적 치료를 받는 환자에서의 이득은 불확실하다.\n의의: 신속검사 도입만으로 환자 결과가 좋아진다는 근거는 아직 부족하다. 어떤 환자군에서, 치료 경로의 어느 단계에 쓸지가 관건이다."
-    },
-    {
-      "pmid": "43226695",
-      "journal": "Infect Control Hosp Epidemiol",
-      "pubDate": "2026-12-22",
-      "titleEn": "Enhancements to clinical decision support for optimized Clostridioides difficile testing: a pragmatic randomized trial.",
-      "titleKo": "Clostridioides difficile 검사 최적화를 위한 임상 의사결정지원 강화 (실용적 무작위시험)",
-      "summaryKo": {
-        "purpose": "C. difficile 검사 적절성을 높이는 EHR 의사결정지원 강화 효과 평가",
-        "design": "9개 병원 실용적 무작위시험",
-        "result": "기존 알림보다 적절한 검사를 늘리지 못함"
-      },
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43226695/",
-      "doi": "10.1017/ice.2026.10626",
-      "detailKo": "목적: C. difficile 과잉 검사를 줄이기 위해 전자의무기록 임상결정의사결정지원(CDS)을 강화하면 검사 적정성이 좋아지는지 평가했다.\n방법: 9개 병원을 실용적 무작위시험으로 나눠, 설사 CDS 오더셋(중재)과 기존 경고 알림(대조)을 비교했다. 적정 검사는 24시간 내 묽은 변 3회 이상, 대장염 증상 1개 이상, 완하제 중단 48시간 이상으로 정의했다.\n결과: 적정 검사의 오즈비는 0.77로 개선이 없었고, 검사율과 병원발생 CDI율도 유의한 차이가 없었다.\n의의: 오더셋 형태의 CDS 강화만으로는 검사 행태가 바뀌지 않았다. 다른 스튜어드십 전략이 필요하다."
     }
   ]
 }
