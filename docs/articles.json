@@ -1,7 +1,202 @@
 {
-  "generatedAt": "2026-12-30",
-  "source": "PubMed E-utilities, daily check 2026-12-30 (edat 2026-12-26..2026-12-29)",
+  "generatedAt": "2026-12-31",
+  "source": "PubMed E-utilities, daily check 2026-12-31 (edat 2026-12-27..2026-12-30)",
   "articles": [
+    {
+      "pmid": "43257644",
+      "journal": "J Infect Dis",
+      "pubDate": "2026-12-30",
+      "titleEn": "Risk of advanced respiratory support or death in hospitalized subjects with acute viral respiratory illness using multistate models.",
+      "titleKo": "급성 바이러스성 호흡기질환 입원 환자에서 고급 호흡보조 또는 사망 위험: 다상태 모델",
+      "summaryKo": {
+        "purpose": "인플루엔자·COVID-19 등 급성 호흡기감염 입원 환자가 악화와 회복을 거치는 단계별 전이에서 기존 임상 예후인자가 어떤 역할을 하는지 평가",
+        "design": "전 세계 INSIGHT FLU003 코호트 성인 입원 환자를 입원, 비침습 환기/고유량, 침습 환기/ECMO, 고급보조 중단 후 입원 지속, 퇴원, 사망의 6개 상태로 나눈 다상태 모델(전이별 Cox)로 분석",
+        "result": "4,968명 중 비침습 환기/고유량 38%, 침습 환기/ECMO 5.6%, 사망 5.5%. 고령과 COPD는 입원에서 비침습 환기로의 진행과 관련됐고, 최고위험군에서는 특히 COVID-19에서 비침습 환기 단계의 사망 예측확률이 높았다"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43257644/",
+      "doi": "10.1093/infdis/jiag594",
+      "detailKo": "목적: 단일 시점-사건 분석으로는 악화와 회복의 순서를 담기 어려워, 단계별 전이의 예후인자와 해석 가능한 위험 프로파일을 만들려 했다.\n방법: INSIGHT FLU003의 급성 호흡기감염 입원 성인을 6개 상태 다상태 모델로 분석하고 감염 종류, 나이, 성별, COPD, 심혈관질환, 만성콩팥병, 국가 소득수준을 평가했다.\n결과: 4,968명(중앙 연령 62세, 여성 48%) 중 비침습 환기/고유량 1,906명(38%), 침습 환기/ECMO 277명(5.6%), 사망 275명(5.5%)이었다. 고령·COPD 등은 전이마다 다르게 작용했고 최고위험군은 더 일찍 비침습 환기로 진행했으며 그 상태에서의 사망 예측확률이 높았다.\n의의: 저자들은 전체 입원 궤적을 모델링하면 단계별 위험 정보를 얻을 수 있고, 상호작용 앱으로 병원 자원 수요 예측에 도움이 될 수 있다고 했다."
+    },
+    {
+      "pmid": "43257637",
+      "journal": "Clin Infect Dis",
+      "pubDate": "2026-12-30",
+      "titleEn": "Pathogen Detection in Hospitalized Patients with Severe and Non-Severe Community-Acquired Pneumonia.",
+      "titleKo": "중증 및 비중증 지역사회획득 폐렴 입원 환자에서의 병원체 검출",
+      "summaryKo": {
+        "purpose": "미국 지역사회획득 폐렴(CAP) 입원 성인에서 병원체 검출 양상을 중증도에 따라 비교",
+        "design": "2022년 11월–2025년 7월 오하이오·플로리다 12개 병원 CAP 입원 성인 후향 코호트. 미생물 검사를 받지 않은 환자는 제외하고 일상 진료 검사에서 세균·바이러스·진균 검출을 평가",
+        "result": "22,268명 중 중증 CAP 8%. 병원체는 전체 26%에서 검출됐고 중증 41% 대 비중증 24%였다. 세균 검출은 중증에서 28% 대 12%로 많았고 바이러스는 16% 대 13%로 차이가 작았다. 비중증에서는 SARS-CoV-2 6.8%, 중증에서는 장내세균목 11.1%가 가장 흔했다"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43257637/",
+      "doi": "10.1093/cid/ciag797",
+      "detailKo": "목적: CAP 입원 성인에서 병원체 검출을 특성화하고 중증도별로 비교하려 했다.\n방법: 2022년 11월부터 2025년 7월까지 12개 병원의 CAP 입원 성인을 후향 분석했고 미생물 검사가 없는 환자는 제외했다.\n결과: 22,268명 중 71%가 65세 이상, 8%가 중증 CAP였다. 혈액배양은 중증 88% 대 비중증 62%, 호흡기 배양 30% 대 19%, 확장 호흡기 패널 17% 대 12%에서 시행됐다. 병원체 검출은 전체 26%(중증 41%, 비중증 24%)였고 세균은 중증에서 더 흔했으며 바이러스 차이는 작았다.\n의의: 대부분은 병원체가 검출되지 않았고, 중증 CAP에서는 세균이 더 자주 검출되며 SARS-CoV-2는 중증도와 무관하게 자주 검출됐다."
+    },
+    {
+      "pmid": "43257606",
+      "journal": "J Infect Dis",
+      "pubDate": "2026-12-30",
+      "titleEn": "Associations between clonal hematopoiesis, inflammatory biomarkers and clinical outcomes in people with HIV - a nested case-control analysis of participants enrolled into the INSIGHT ESPRIT, START and SMART trials.",
+      "titleKo": "HIV 감염자에서 클론성 조혈, 염증 바이오마커와 임상 결과의 관련성: INSIGHT ESPRIT·START·SMART 참여자 내포 환자-대조군 분석",
+      "summaryKo": {
+        "purpose": "HIV 감염자에서 클론성 조혈(CH)이 임상 결과와 관련되는지 확인",
+        "design": "INSIGHT의 ESPRIT·SMART·START 무작위시험 참여자 내포 환자-대조군 연구. 중대한 비AIDS 사건이 있는 환자를 연구·나이·성별·인종으로 대조군과 짝짓고 56개 유전자 패널로 CH(변이대립유전자분율 1% 초과)를 평가",
+        "result": "689명(환자 174명) 중 14%에서 CH가 있었다. CH는 IL-6(OR 3.64)와 D-dimer(OR 2.39) 상승과 관련됐지만 중대한 비AIDS 사건 복합결과와는 관련이 없었다(OR 0.94)"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43257606/",
+      "doi": "10.1093/infdis/jiag621",
+      "detailKo": "목적: HIV 감염자에서 CH 위험이 높지만 임상 결과와의 관련성은 불명확해 이를 평가하려 했다.\n방법: INSIGHT 3개 무작위시험 참여자 중 중대한 비AIDS 사건 환자와 짝지은 대조군을 대상으로 56개 유전자 패널 염기서열 분석을 했다.\n결과: 689명 중 97명(14%)에서 176개 변이가 확인됐다. CH는 고령에서 흔했고 IL-6와 D-dimer 상승과 관련됐으나 CD4 최저치, 과거 AIDS, hsCRP와는 관련이 없었으며 임상 사건 복합결과와도 관련이 없었다.\n의의: CH는 염증·응고 표지자 상승과 독립적으로 관련됐지만 임상 사건과는 관련되지 않았다."
+    },
+    {
+      "pmid": "43257602",
+      "journal": "J Infect Dis",
+      "pubDate": "2026-12-30",
+      "titleEn": "Periodic Presumptive Treatment with Metronidazole Increases Lactobacillus and Reduces Abundance of Vaginal Bacteria Associated with Bacterial Vaginosis and HIV Acquisition.",
+      "titleKo": "메트로니다졸 주기적 추정 치료가 Lactobacillus를 늘리고 세균성 질염·HIV 획득 관련 질 세균을 줄인다",
+      "summaryKo": {
+        "purpose": "메트로니다졸+미코나졸 질내 주기적 추정 치료(PPT)가 질 미생물군 다양성과 구성에 미치는 군집 수준 효과 평가",
+        "design": "케냐·미국 여성 무작위 이중맹검 시험의 221명에서 12개월간 모은 1,454개 검체를 16S rRNA 유전자 PCR·심층 염기서열 분석하고 PPT군 111명과 위약군 110명을 비교",
+        "result": "PPT군에서 질 세균 알파 다양성이 낮아지고 Lactobacillus 종 상대풍부도가 높아졌으며, 세균성 질염 관련 Gardnerella 등과 HIV 관련 Sneathia 등이 낮아졌다"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43257602/",
+      "doi": "10.1093/infdis/jiag627",
+      "detailKo": "목적: 12개월간 매달 5일 고함량 질내 메트로니다졸+미코나졸 PPT가 세균성 질염을 줄인 시험에서 미생물군 효과를 보려 했다.\n방법: 221명의 1,454개 검체를 16S rRNA 분석해 다양성과 분류군 상대풍부도를 PPT군과 위약군에서 비교했다.\n결과: PPT군에서 알파 다양성이 낮고 베타 다양성이 달랐으며 Lactobacillus iners·jensenii가 높고 Gardnerella, Fannyhessea vaginae, Megasphaera lornae, Sneathia, Parvimonas micra 등이 낮았다.\n의의: 1년 PPT는 질 세균 군집 다양성을 낮추고 Lactobacillus 집락을 촉진하며 세균성 질염·HIV 획득 위험 관련 세균을 줄였다."
+    },
+    {
+      "pmid": "43256777",
+      "journal": "J Infect Dis",
+      "pubDate": "2026-12-30",
+      "titleEn": "Higher baseline HAI titers reduce seroconversion after PCR-confirmed influenza virus infection.",
+      "titleKo": "높은 기저 HAI 역가는 PCR 확진 인플루엔자 감염 후 혈청전환을 줄인다",
+      "summaryKo": {
+        "purpose": "인플루엔자 감염 후에도 백신 접종에서 보고된 항체 천장효과가 나타나는지 확인",
+        "design": "홍콩·중국 본토·뉴질랜드 4개 코호트에서 PCR 확진 인플루엔자 감염의 기저 HAI·뉴라미니다아제 항체 역가와 감염 후 반응의 관련성을 베이지안 혼합효과·회귀 모델로 분석. 혈청전환은 역가 4배 이상 상승해 40 이상 도달로 정의",
+        "result": "PCR 확진 감염 327건 중 HAI 혈청전환은 50.2%에 불과했다. 기저 HAI 역가가 높을수록 감염 후 역가와 혈청전환 확률이 유의하게 낮아졌고 뉴라미니다아제 항체에서도 천장효과가 보였다"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43256777/",
+      "doi": "10.1093/infdis/jiag614",
+      "detailKo": "목적: 혈청학 연구의 감염 발생 추정은 항체 역가 상승에 의존하는데, 감염 후에도 천장효과가 있는지 보려 했다.\n방법: 4개 코호트의 PCR 확진 인플루엔자 감염에서 기저 HAI·NAI 역가와 감염 후 반응을 모델링했다.\n결과: 327건 중 HAI 혈청전환은 50.2%(95% 신뢰구간 44.6–55.7%)였다. 기저 역가가 높을수록 감염 후 역가와 혈청전환 확률이 낮아졌고 효과 크기는 균주·코호트마다 달랐으며 나이도 관련됐다.\n의의: 천장효과를 반영하면 종단 연구의 감염 발생 추정을 개선할 수 있다."
+    },
+    {
+      "pmid": "43256655",
+      "journal": "Clin Infect Dis",
+      "pubDate": "2026-12-30",
+      "titleEn": "Long-acting Cabotegravir/Rilpivirine and Lenacapavir Use During Pregnancy Among Women With Human Immunodeficiency Virus in a Safety Net Health System in the U.S. South.",
+      "titleKo": "미국 남부 안전망 의료체계에서 HIV 감염 임신 여성의 장기지속형 카보테그라비르/릴피비린과 레나카파비르 사용",
+      "summaryKo": {
+        "purpose": "바이러스 억제에 어려움이 있던 HIV 감염 임신 여성에서 장기지속형 카보테그라비르/릴피비린 ± 레나카파비르 사용 결과 보고",
+        "design": "미국 남부 안전망 의료체계의 임신 여성 8명에서 임신 중 장기지속형 치료 시작 5명·지속 3명을 1.5년간 추적",
+        "result": "8명 모두 바이러스 억제를 달성했고 주산기 전파와 관찰된 안전성 문제는 없었으며 거의 모든 주사가 제때 투여됐다"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43256655/",
+      "doi": "10.1093/cid/ciag618",
+      "detailKo": "목적: 바이러스 억제에 어려움이 있던 HIV 감염 임신 여성에서 장기지속형 치료 사용을 보고하려 했다.\n방법: 임신 중 카보테그라비르/릴피비린 ± 레나카파비르를 시작(5명)하거나 지속(3명)한 8명을 1.5년간 추적했다.\n결과: 대부분 장기간 바이러스혈증이 있었으나 모두 바이러스 억제를 달성했고 주산기 전파와 관찰된 안전성 문제는 없었으며 거의 모든 주사가 제때 투여됐다.\n의의: 표본이 8명으로 작아 일반화에는 한계가 있지만, 이 집단에서는 억제 달성과 안전성 문제가 관찰되지 않았다."
+    },
+    {
+      "pmid": "43255951",
+      "journal": "Open Forum Infect Dis",
+      "pubDate": "2026-12-29",
+      "titleEn": "Predicted HIV-1 Sensitivity to Lenacapavir, Islatravir, and Doravirine in Rural South Africa.",
+      "titleKo": "남아프리카 농촌에서 레나카파비르·이슬라트라비르·도라비린에 대한 HIV-1 예측 감수성",
+      "summaryKo": {
+        "purpose": "남아프리카 농촌 HIV-1 염기서열에서 신규 항레트로바이러스제에 대한 예측 내성 빈도 확인",
+        "design": "2018–2020년 수집한 HIV-1 염기서열 1,086개를 Stanford HIVdb 기준으로 분석",
+        "result": "레나카파비르 저수준 이상 내성 기준을 충족한 염기서열은 없었다. 완전한 내성 관련 코돈 자료가 있는 경우 이슬라트라비르 예측 내성 11.4%, 도라비린 8.9%였고 항레트로바이러스 치료 경험자에서 더 흔했다"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43255951/",
+      "doi": "10.1093/ofid/ofag833",
+      "detailKo": "목적: 신규 요법 평가를 위한 역사적 유전형 참고자료를 제공하려 했다.\n방법: 2018–2020년 남아프리카 농촌 HIV-1 염기서열 1,086개를 분석했다.\n결과: 레나카파비르 저수준 이상 내성은 없었고, 이슬라트라비르와 도라비린 예측 내성은 각각 11.4%와 8.9%로 주로 기존 역전사효소 변이를 반영했다.\n의의: 저자들은 임상적 의미는 아직 불확실하다고 했다."
+    },
+    {
+      "pmid": "43256358",
+      "journal": "Open Forum Infect Dis",
+      "pubDate": "2026-12-23",
+      "titleEn": "Diagnostic Yield of a Second Lumbar Puncture in Tuberculous Meningitis.",
+      "titleKo": "결핵성 뇌수막염에서 두 번째 요추천자의 진단 수율",
+      "summaryKo": {
+        "purpose": "의심 결핵성 뇌수막염(TBM)에서 첫 뇌척수액 검사가 비진단적일 때 두 번째 요추천자의 추가 진단 수율 평가",
+        "design": "인도네시아·남아프리카·우간다 다기관 HARVEST 무작위시험 참여자 분석. 첫 요추천자 음성 후 진단 불확실성이 지속되면 7일 이내 두 번째 요추천자를 시행할 수 있었고, 양성은 Xpert MTB/RIF·Ultra 또는 항산균 도말로 결핵균 검출로 정의",
+        "result": "487명 중 첫 요추천자 양성 35%. 첫 검사 음성 317명 중 156명이 재검사를 받았고 31명(20%)에서 결핵균이 검출됐다. Xpert Ultra 수율은 20%, 도말은 2%였다"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43256358/",
+      "doi": "10.1093/ofid/ofag848",
+      "detailKo": "목적: TBM은 뇌척수액 미생물 검사의 민감도가 불완전해 진단이 어려워 재검사의 수율을 평가하려 했다.\n방법: HARVEST 시험에서 첫 검사 음성 후 7일 이내 두 번째 요추천자를 받은 참여자를 분석했다.\n결과: 487명 중 170명(35%)이 첫 검사에서 양성이었다. 음성 317명 중 156명(49%)이 재검사를 받았고 31명(20%)이 양성이었으며 Xpert Ultra 20%(29/142), 도말 2%(1/56)였다.\n의의: 임상 의심이 높으면 대용량 재요추천자를 고려할 만하지만, 음성 분자검사만으로 TBM을 배제할 수는 없다."
+    },
+    {
+      "pmid": "43256007",
+      "journal": "Open Forum Infect Dis",
+      "pubDate": "2026-12-23",
+      "titleEn": "Persistent Low-Level Viremia and Risk of Serious Clinical Outcomes in the Contemporary Integrase Strand Transfer Inhibitor Era: A Time-Updated Analysis.",
+      "titleKo": "현대의 통합효소 가닥전이 억제제 시대에 지속성 저수준 바이러스혈증과 중대한 임상 결과 위험: 시간갱신 분석",
+      "summaryKo": {
+        "purpose": "지속성 저수준 바이러스혈증(50–199 copies/mL)이 중대한 임상 사건·사망 위험과 관련되는지 평가",
+        "design": "HIV 감염자 2,358명을 9년간 추적한 시간갱신 분석",
+        "result": "지속성 저수준 바이러스혈증은 중대한 임상 사건이나 사망 위험 증가와 유의하게 관련되지 않았다"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43256007/",
+      "doi": "10.1093/ofid/ofag846",
+      "detailKo": "목적: 통합효소 억제제 시대에 지속성 저수준 바이러스혈증의 예후 의미를 평가하려 했다.\n방법: HIV 감염자 2,358명을 9년간 추적하며 시간갱신 분석을 했다.\n결과: 50–199 copies/mL의 지속성 저수준 바이러스혈증은 중대한 임상 사건·사망 위험 증가와 유의한 관련이 없었다.\n의의: 저자들은 현대 치료 시대에는 그 예후 의미가 제한적일 수 있다고 했다."
+    },
+    {
+      "pmid": "43255975",
+      "journal": "Open Forum Infect Dis",
+      "pubDate": "2026-12-21",
+      "titleEn": "The Tuberculosis Infection Treatment Cascade in the Military Health System: Treatment Initiation, Re-engagement, and Completion.",
+      "titleKo": "군 의료체계에서 결핵 감염 치료 연속과정: 치료 시작, 재참여와 완료",
+      "summaryKo": {
+        "purpose": "미국 군인에서 결핵 감염 예방치료의 시작·완료와 초기 미완료 후 재시도 결과 평가",
+        "design": "2019–2024년 새로 결핵 감염이 문서화된 현역 군인을 군 의료체계 자료로 후향 분석. 약국 조제 기록으로 시작·완료를 평가하고 완료는 정해진 기간 내 80% 이상 조제로 정의",
+        "result": "2,306명 중 83.3%가 치료를 시작했고 시작자 중 71.6%가 초기 요법을 완료했다. 재시도를 포함하면 76.9%가 결국 완료했다. 3HP와 3HR은 4R보다 완료 오즈가 높았고 6H/9H는 낮았다"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43255975/",
+      "doi": "10.1093/ofid/ofag844",
+      "detailKo": "목적: 결핵 감염 치료 시작 후 이탈과 초기 미완료 후 결과가 잘 알려져 있지 않아 연속과정을 평가하려 했다.\n방법: 2019–2024년 현역 군인 2,306명의 조제 기록을 후향 분석했다.\n결과: 83.3%가 시작했고 시작자 중 71.6%가 초기 요법을 완료했으며 재시도 포함 최종 완료는 76.9%였다. 초기 완료율은 6H/9H 60.2%에서 3HR 78.4%까지 다양했고, 재시도한 사람 중 76.7%가 완료했다.\n의의: 시작률은 높지만 시작 후 이탈이 문제이며, 미완료자 재참여가 중요한 기회일 수 있다."
+    },
+    {
+      "pmid": "43255966",
+      "journal": "Open Forum Infect Dis",
+      "pubDate": "2026-12-21",
+      "titleEn": "Vibrio cholerae Infection, Illness, and Detection: a Narrative Review of Evidence and Implications for Burden Estimation.",
+      "titleKo": "Vibrio cholerae 감염, 질병과 검출: 부담 추정에 대한 근거와 함의의 서술적 리뷰",
+      "summaryKo": {
+        "purpose": "콜레라 부담 추정이 놓치는 감염과 과대계상을 포함해 감염·질병·검출 관계의 근거를 종합",
+        "design": "PubMed·Embase·Global Index Medicus에서 감염-사례 비, 중증도 분포, 지역사회 대 병원 보고를 다룬 논문을 서술적으로 리뷰. 이질성 때문에 메타분석은 하지 않음",
+        "result": "24개국 56개 연구를 포함했다. 대부분 환경에서 감염 다수는 무증상이자 미보고였고, 보고된 콜레라 사망 1건당 최소 1건의 미보고 지역사회 사망이 시사됐다. 5세 미만에서는 감염-사례 비가 일관되게 낮았다"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43255966/",
+      "doi": "10.1093/ofid/ofag852",
+      "detailKo": "목적: 수동 감시에 기반한 콜레라 부담 추정은 미확인 감염과 비특이 사례정의로 인한 과대계상을 모두 포함할 수 있어 그 간극을 종합하려 했다.\n방법: 세 데이터베이스의 관련 연구를 서술적으로 리뷰했고 연구 설계·결과 정의 이질성으로 메타분석은 하지 않았다.\n결과: 24개국 56개 연구에서 추정치는 크게 달랐지만 대부분 감염은 무증상·미보고였고, 인구기반·종단·적극적 유행조사 연구에서 미보고 비가 가장 컸으며 무증상 비율은 풍토지역에서 더 높았다.\n의의: 전 세계 단일 값으로 요약할 수 없으며, 지역 자료가 없으면 여러 시나리오와 불확실성을 투명하게 제시해야 한다."
+    },
+    {
+      "pmid": "43255946",
+      "journal": "Open Forum Infect Dis",
+      "pubDate": "2026-12-18",
+      "titleEn": "Rule-Guided Prompting of Large Language Models for Clinical Symptom Extraction in Pediatric Diarrhea.",
+      "titleKo": "소아 설사에서 임상 증상 추출을 위한 규칙 안내 대형언어모델 프롬프팅",
+      "summaryKo": {
+        "purpose": "자유텍스트 소아 응급실 기록에서 설사 관련 소견을 규칙 안내 LLM 프롬프팅으로 추출할 수 있는지 평가",
+        "design": "997개 기록을 설사, 혈성 설사, 기간, 발열, 오심, 구토 6개 소견으로 주석하고, 과제별 미세조정 없이 LLaMA 3.1 8B와 3.3 70B를 같은 프롬프트로 평가",
+        "result": "70B 모델은 설사·발열·구토에서 F1 0.97 이상이었다. 설사 기간 분류 macro F1은 70B 0.78 대 8B 0.58로 차이가 컸다"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43255946/",
+      "doi": "10.1093/ofid/ofag858",
+      "detailKo": "목적: 구조화된 증상 자료 부족이 임상예측규칙 검증·구현을 제한해 LLM 추출 가능성을 평가하려 했다.\n방법: 주석한 997개 소아 응급실 기록에서 두 오픈웨이트 LLM을 미세조정 없이 비교했다.\n결과: 흔한 소견에서는 두 모델 모두 잘했고 70B가 더 정확했다. 오심·설사 기간처럼 드물거나 맥락 의존적인 소견에서 차이가 컸다.\n의의: 프롬프트 공학 LLM은 과제별 훈련 없이도 증상을 추출할 수 있어 예측규칙 외부검증과 항생제 관리의 기반이 될 수 있다."
+    },
+    {
+      "pmid": "43255956",
+      "journal": "Open Forum Infect Dis",
+      "pubDate": "2026-12-08",
+      "titleEn": "Capturing Cell-Associated Signal With an Automated Workflow to Enhance HIV-1 Nucleic Acid Testing Performance.",
+      "titleKo": "HIV-1 핵산검사 성능 향상을 위한 세포 관련 신호 포착 자동화 워크플로",
+      "summaryKo": {
+        "purpose": "전혈 HIV-1 핵산검사(NAT)가 혈장 검사보다 검출을 높이는 신호의 출처를 확인하고 자동화 워크플로로 회수",
+        "design": "항레트로바이러스 치료 중인 HIV 감염자 20명에서 혈액 구획을 분획해 세포 관련 신호와 혈소판 유래 신호를 구분하고 자동화 워크플로를 구현",
+        "result": "검출 향상은 주로 혈소판이 아닌 세포 관련 신호에서 왔고, 이를 회수하는 자동화 워크플로를 구현했다. 초록에는 정량 성능 수치가 제시되지 않았다"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43255956/",
+      "doi": "10.1093/ofid/ofag822",
+      "detailKo": "목적: 혈장 NAT는 치료 중 저수준 바이러스혈증을 놓칠 수 있어 전혈 NAT의 검출 향상 출처를 확인하려 했다.\n방법: 치료 중인 20명에서 혈액 구획 분획을 시행하고 자동화 워크플로를 구현했다.\n결과: 향상은 주로 세포 관련 신호에서 왔고 혈소판 유래 신호는 아니었다.\n의의: 초록 범위에서는 자동화로 세포 관련 신호를 회수할 수 있음을 보였으나 정량 성능은 제시되지 않았다."
+    },
     {
       "pmid": "43253024",
       "journal": "J Infect Dis",
@@ -106,201 +301,6 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43243822/",
       "doi": "10.1016/j.cmi.2026.12.021",
       "detailKo": "목적: 임질은 발생과 항균제 내성이 늘고 있어 효과적인 예방이 필요하다. MenB 백신의 임균 교차보호 근거, 임균 특이 백신 개발의 진전, 핵심 과제와 우선순위를 요약했다.\n방법: PubMed/MEDLINE, Embase, Scopus, ClinicalTrials.gov에서 Neisseria gonorrhoeae, 백신 접종, MenB 백신, 관련 임상·관찰 연구와 시험을 검색했다.\n결과: 외막소포를 함유한 MenB 백신은 관찰연구에서 임균에 대한 중간 정도의 보호가 시사됐고, 동물모델과 사람에서 4CMenB에 대한 교차반응성 전신·점막 면역반응이 이를 뒷받침했다. 그러나 감염 고위험 남성을 대상으로 한 최근 무작위대조시험에서는 4CMenB의 보호효과가 입증되지 않았다. 백신 효과는 임균 노출 정도가 다른 집단마다 다를 수 있다. 항원 변이, 면역 회피, 보호면역에 대한 이해 부족, 확립된 보호 상관지표의 부재가 주요 장벽이며, 임균 특이 후보 여러 개가 전임상·임상 개발 단계에 있다.\n의의: 노출 정도가 다른 남녀 대상 진행 중 시험이 4CMenB의 역할을 정할 것이다. 향후 개발은 보호 상관지표 규명, 보존 표적 확인, 다양한 집단과 감염 부위에서의 효능 입증을 우선해야 하고, 백신은 진단·항균제 스튜어드십·감시와 통합해야 한다."
-    },
-    {
-      "pmid": "43245671",
-      "journal": "Open Forum Infect Dis",
-      "pubDate": "2026-12-24",
-      "titleEn": "Incidence and Modifiable Etiological Factors of Surgical-Site Infection: A European Prospective Multicenter Cohort Study.",
-      "titleKo": "수술부위감염의 발생률과 교정 가능한 원인 요인: 유럽 전향 다기관 코호트 연구",
-      "summaryKo": {
-        "purpose": "수술부위감염(SSI)의 역학과 교정 가능한 원인 요인을 파악해 향후 SSI 예방 중재 연구의 근거 마련",
-        "design": "18세 이상, 11개 수술 종류 환자를 전향 등록해 수술 후 최대 90일 추적. 황색포도알균 집락자를 과대표집해 표집 가중치를 적용하고 다변수 Cox 모형으로 전체 SSI와 심부/장기공간 SSI 요인 분석",
-        "result": "5,004명 중 354명(7.1%)에서 SSI 발생. 가중 누적발생률은 전체 SSI 5.2%(95% CI 4.8–5.6), 심부/장기공간 SSI 1.4%(1.2–1.7). 확인된 미생물 중 황색포도알균 26.7%, 장내세균목 14.2%, 기타 포도알균 14.2%. 수술 전 황색포도알균 보균, 남성, 수술 종류, 배액관, ASA 점수 4 이상, 높은 BMI, 높은 Charlson 동반질환지수가 전체 SSI 위험과 독립적으로 관련"
-      },
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43245671/",
-      "doi": "10.1093/ofid/ofag803",
-      "detailKo": "목적: 수술부위감염(SSI)은 상당한 이환과 사망을 일으킨다. SSI 예방 중재 연구를 뒷받침하려면 역학과 교정 가능한 원인 요인을 더 잘 이해해야 한다.\n방법: 18세 이상으로 11개 수술 종류 중 하나를 받는 환자를 전향 등록해 수술 후 최대 90일까지 모든 원인의 SSI 발생을 추적했다. 황색포도알균 집락자를 과대표집했으므로 모든 분석에 표집 가중치를 썼고, 다변수 Cox 모형으로 전체 SSI(1차 결과)와 심부/장기공간 SSI(2차 결과)의 원인 요인을 찾았다.\n결과: 등록 코호트 5,004명(연령 중앙값 66세, 남성 49.9%) 중 354명(7.1%)에서 SSI가 발생했다. 가중 누적발생률은 전체 SSI 5.2%(95% CI 4.8–5.6), 심부/장기공간 SSI 1.4%(1.2–1.7)였다. 병원체는 SSI 환자의 53.8%에서 확인됐고, 확인된 미생물 중 황색포도알균 26.7%, 장내세균목 14.2%, 기타 포도알균 14.2%였다. 수술 전 황색포도알균 보균, 남성, 수술 종류, 수술 배액관, ASA 점수 4 이상, 높은 체질량지수(BMI), 높은 Charlson 동반질환지수가 전체 SSI 위험 증가와 독립적으로 관련됐고, 심부/장기공간 SSI에서는 수술 전 보균과 제거할 수 없는 임플란트가 원인 요인이었다.\n의의: 수술 전 황색포도알균 보균과 높은 BMI는 교정 가능한 요인으로, 청결 수술에서 예방 전략의 표적이 될 수 있다."
-    },
-    {
-      "pmid": "43245697",
-      "journal": "Open Forum Infect Dis",
-      "pubDate": "2026-12-17",
-      "titleEn": "Severe Adenovirus Infection in Previously Healthy Young Adults: Clinical and Genetic Findings.",
-      "titleKo": "이전에 건강했던 젊은 성인에서 중증 아데노바이러스 감염: 임상·유전 소견",
-      "summaryKo": {
-        "purpose": "인간 아데노바이러스 7형(HAdV-7) 중증 질환의 원인을 이해해 치료 개선의 단서 찾기 (현재 효과적인 치료 없음)",
-        "design": "2024년 핀란드 HAdV-7 유행에서 중증 환자 18례의 임상 특성 분석, 이전에 건강했던 젊은 중증 환자 5명에서 전엑솜 시퀀싱",
-        "result": "모든 환자가 증상 발생 2주 후에도 높은 바이러스량을 보였다. 전엑솜 시퀀싱한 5명에서 인터페론 신호, NF-κB 신호, cGAS-STING DNA 감지 경로의 의미 불명 변이가 발견됐다"
-      },
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43245697/",
-      "doi": "10.1093/ofid/ofag834",
-      "detailKo": "목적: 인간 아데노바이러스 7형(HAdV-7)은 중증 급성호흡기질환과 사망 증가를 동반하는 유행을 일으키며, 중증 아데노바이러스 감염에 효과적인 치료는 아직 없다. 중증 질환의 원인을 이해하면 치료 개선에 도움이 될 수 있다.\n방법: 2024년 핀란드 HAdV-7 유행에서 중증 환자 18례의 특성을 분석했고, 아데노바이러스에 대한 면역반응 장애를 일으킬 유전 결함을 찾기 위해 이전에 건강했던 젊은 중증 환자 5명에서 전엑솜 시퀀싱을 했다.\n결과: 모든 환자가 증상 발생 2주 후에도 높은 바이러스량을 보였다. 전엑솜 시퀀싱에서는 인터페론 신호, NF-κB 신호, cGAS-STING DNA 감지 경로에서 의미 불명 변이가 발견됐다.\n의의: 선천면역 경로의 취약성이 중증화와 관련될 가능성을 시사하지만, 발견된 변이는 의미 불명이라 인과관계가 확정된 것은 아니다."
-    },
-    {
-      "pmid": "43241295",
-      "journal": "J Infect Dis",
-      "pubDate": "2026-12-25",
-      "titleEn": "Integrated Longitudinal Assessment of Therapeutic Response Reveals Persistent Biomarker Abnormalities Despite Standard Multidrug Therapy in Patients at the Lepromatous End of the Ridley-Jopling Spectrum.",
-      "titleKo": "Ridley-Jopling 스펙트럼의 나종형 쪽 환자에서 표준 다제요법 후에도 지속되는 바이오마커 이상: 치료 반응의 통합 종단 평가",
-      "summaryKo": {
-        "purpose": "고정기간 다제요법(MDT) 완료가 생물학적 해소와 일치하는지, 나종형 한센병에서 보완적 검사 바이오마커들의 종단 동역학 평가",
-        "design": "나종형 한센병 환자 46명, 표준 24회 MDT. 진단 시·12회·24회 시점에 피부도말 세균지수(SBI), 조직병리 세균지수(HBI), RLEP-qPCR, anti-PGL-I IgM ELISA 측정",
-        "result": "세균 DNA는 12회까지 피부생검 >90%, 도말 >98% 감소해 24회에 >98%·>99% 감소. 반면 HBI 중앙값은 6.0→5.0→3.0으로 치료 완료 시에도 조직 내 항산성 물질 잔존. 항체 역가는 24회에 48.8% 감소, 2년차에는 정체(P=.069)"
-      },
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43241295/",
-      "doi": "10.1093/infdis/jiag609",
-      "detailKo": "목적: 고정기간 다제요법(MDT) 완료가 생물학적 해소와 일치하는지, 나종형 한센병에서 보완적 검사 바이오마커들의 종단 동역학 평가.\n방법: 나종형 한센병 환자 46명, 표준 24회 MDT. 진단 시·12회·24회 시점에 피부도말 세균지수(SBI), 조직병리 세균지수(HBI), RLEP-qPCR, anti-PGL-I IgM ELISA 측정.\n결과: 세균 DNA는 12회까지 피부생검 >90%, 도말 >98% 감소해 24회에 >98%·>99% 감소. 반면 HBI 중앙값은 6.0→5.0→3.0으로 치료 완료 시에도 조직 내 항산성 물질이 남았다. 항체 역가는 24회에 48.8% 감소했고 2년차에는 정체됐다(P=.069).\n의의: 운영상 치료 완료와 병원체 제거는 분리되어 있어, 잔존 조직 저장소나 정체된 혈청학을 오해하지 않으려면 다차원 모니터링이 필요하다는 결론이다."
-    },
-    {
-      "pmid": "43241294",
-      "journal": "J Infect Dis",
-      "pubDate": "2026-12-25",
-      "titleEn": "Epidemiology and Financial Cost of Public Swimming Pool-Associated Cryptosporidiosis Outbreaks in Australia.",
-      "titleKo": "호주 공공 수영장 관련 크립토스포리디움증 유행의 역학과 재정 비용",
-      "summaryKo": {
-        "purpose": "호주 공공 수영장 관련 크립토스포리디움증 유행의 역학을 기술하고 빅토리아주의 재정 비용 추정 (2024년 신고 건수는 2001년 신고 시작 이후 최고)",
-        "design": "OzFoodNet 전국 유행 감시자료(2001–2024)와 빅토리아주 사례자료(2019–2024)로 다른 원인의 유행과 빈도·규모·기간·입원 비교, 2024년 빅토리아주 비용 추정",
-        "result": "공공 수영장이 호주 유행의 88%, 빅토리아주 유행의 96%를 차지했고 2024년에 최다 발생. 빅토리아주에서는 규모 3배, 기간은 빅토리아주 3배·전국 2배 길었으며 어린이가 과대표됨. 전국 입원율 5%, 2024년 빅토리아주 비용은 미화 520만 달러로 추정"
-      },
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43241294/",
-      "doi": "10.1093/infdis/jiag608",
-      "detailKo": "목적: 호주 공공 수영장 관련 크립토스포리디움증 유행의 역학을 기술하고 빅토리아주의 재정 비용 추정. 2024년 신고 건수는 2001년 신고 시작 이후 최고였다.\n방법: OzFoodNet 전국 유행 감시자료(2001–2024)와 빅토리아주 사례자료(2019–2024)로 다른 원인의 유행과 빈도·규모·기간·입원을 비교하고 2024년 빅토리아주 비용을 추정.\n결과: 공공 수영장이 호주 유행의 88%, 빅토리아주 유행의 96%를 차지했고 2024년에 최다 발생했다. 연간 수영장 유행 수와 사례 수는 전국 신고 건수와 상관했다. 빅토리아주에서는 규모가 3배, 기간은 빅토리아주 3배·전국 2배 길었고 어린이가 과대표됐다. 전국 입원율 5%, 2024년 빅토리아주 비용은 미화 520만 달러로 추정됐다.\n의의: 재발·규모·기간·어린이 부담과 재정 부담을 근거로 공공 수영장의 미생물 안전 개선이 필요하다는 결론이다."
-    },
-    {
-      "pmid": "43240891",
-      "journal": "Clin Microbiol Infect",
-      "pubDate": "2026-12-24",
-      "titleEn": "Antimicrobial resistance in Bacteroides fragilis: International surveillance of invasive clinical isolates, 2024 (ReSuBacfrag 2024).",
-      "titleKo": "Bacteroides fragilis의 항균제 내성: 2024년 침습성 임상 분리주의 국제 감시 (ReSuBacfrag 2024)",
-      "summaryKo": {
-        "purpose": "혐기성 세균은 체계적 항균제 내성 감시가 부족해, 표준화된 방법으로 넓은 지역의 침습성 B. fragilis 분리주 내성 데이터 확보",
-        "design": "전 세계 임상미생물 검사실이 2024년 혈액배양·뇌척수액 분리주를 기여, EUCAST 혐기성 디스크확산법으로 임상 관련 항균제 4종 감수성 검사",
-        "result": "24개국 138개 기관에서 중복 제외 1,552주(혈액배양 1,551주, 뇌척수액 1주). 내성률은 피페라실린-타조박탐 9.7%, 메로페넴 14.4%, 클린다마이신 22.4%, 메트로니다졸 2.9%. 2개 이상 항균제 동시 내성 10.0%"
-      },
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43240891/",
-      "doi": "10.1016/j.cmi.2026.12.006",
-      "detailKo": "목적: 혐기성 세균은 체계적 항균제 내성 감시가 부족해, 표준화된 방법으로 넓은 지역의 침습성 B. fragilis 분리주 내성 데이터를 확보하려 했다.\n방법: 전 세계 임상미생물 검사실이 2024년 혈액배양·뇌척수액 분리주를 기여했고, EUCAST 혐기성 디스크확산법으로 임상 관련 항균제 4종 감수성을 검사했다.\n결과: 24개국 138개 기관에서 중복 제외 1,552주(혈액배양 1,551주, 뇌척수액 1주)를 얻었다. 내성률은 피페라실린-타조박탐 9.7%, 메로페넴 14.4%, 클린다마이신 22.4%, 메트로니다졸 2.9%였고, 2개 이상 항균제 동시 내성은 10.0%, B. fragilis 혈액배양 양성률은 0.7%로 추정됐다.\n의의: 학계 주도 대규모 표준화 감시가 가능함을 보인 연구로, 내성률은 최근 문헌과 비슷했으나 보고 간 방법 비교가능성은 제한적이다. 혐기성 세균 내성 감시 공백을 줄여야 한다는 결론이다."
-    },
-    {
-      "pmid": "43239683",
-      "journal": "J Infect Dis",
-      "pubDate": "2026-12-24",
-      "titleEn": "Safety and Immunogenicity of Bivalent Respiratory Syncytial Virus Vaccine (RSVpreF) in Older Adults With HIV.",
-      "titleKo": "HIV 감염 고령자에서 2가 RSV 백신(RSVpreF)의 안전성과 면역원성",
-      "summaryKo": {
-        "purpose": "잘 조절되는 HIV 감염 고령자에서 2가 RSVpreF 백신의 안전성과 면역원성 평가",
-        "design": "3상 RENOIR 시험 사후분석. HIV 감염자 141명 중 72명이 백신 접종, 전체 36,862명 및 HIV 없는 150명과 비교",
-        "result": "1개월 내 이상반응 16.7%(전체 10.8%), 모두 경증·중등도. 중화항체 역가는 위약 대비 9–10배로 HIV 없는 군과 비슷"
-      },
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43239683/",
-      "doi": "10.1093/infdis/jiag622",
-      "detailKo": "목적: 잘 조절되는 HIV 감염 고령자에서 2가 RSVpreF 백신의 안전성과 면역원성 평가.\n방법: 3상 RENOIR 시험 사후분석. HIV 감염자 141명 중 72명이 백신 접종, 전체 36,862명 및 HIV 없는 150명과 비교.\n결과: 1개월 내 이상반응 16.7%(전체 10.8%), 모두 경증·중등도. 중화항체 역가는 위약 대비 9–10배로 HIV 없는 군과 비슷.\n의의: CD4 >200 cells/mm3이고 바이러스가 억제된 고령 HIV 감염자에서는 안전성 양상이 전체 집단과 비슷했고 강한 면역반응이 나타났다. 다만 HIV 감염자 표본이 작고 잘 조절되는 경우에 한정된다."
-    },
-    {
-      "pmid": "43237558",
-      "journal": "J Infect Dis",
-      "pubDate": "2026-12-24",
-      "titleEn": "A High-Throughput Assay to Measure Antibodies That Inhibit Plasmodium falciparum-Infected Erythrocyte Binding to Endothelial Protein C Receptor.",
-      "titleKo": "열대열원충 감염 적혈구의 EPCR 결합을 억제하는 항체 측정 고처리량 검사법",
-      "summaryKo": {
-        "purpose": "중증 말라리아와 관련된 EPCR 결합 억제항체를 재는 고처리량 검사법 개발",
-        "design": "감염 적혈구를 이용한 비색 검사 개발 후 파푸아뉴기니 소아의 중증·비복잡성 말라리아 혈장으로 검증",
-        "result": "검사 재현성 양호(Spearman ρ=0.81). 억제항체는 비복잡성 말라리아에서 더 높음(중앙값 61.6% 대 54.9%, p=0.019)"
-      },
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43237558/",
-      "doi": "10.1093/infdis/jiag596",
-      "detailKo": "목적: 중증 말라리아와 관련된 EPCR 결합 억제항체를 재는 고처리량 검사법 개발.\n방법: 감염 적혈구를 이용한 비색 검사 개발 후 파푸아뉴기니 소아의 중증·비복잡성 말라리아 혈장으로 검증.\n결과: 검사 재현성 양호(Spearman ρ=0.81). 억제항체는 비복잡성 말라리아에서 더 높음(중앙값 61.6% 대 54.9%, p=0.019).\n의의: EPCR 결합 억제항체가 중증 말라리아로부터 보호할 수 있다는 근거를 뒷받침하며, 백신·역학 연구에 쓸 수 있는 도구를 제공한다."
-    },
-    {
-      "pmid": "43235874",
-      "journal": "J Infect Dis",
-      "pubDate": "2026-12-24",
-      "titleEn": "Cerebrospinal Fluid Cellular Hypo-inflammation and Neurologic Severity Define Mortality Risk in Tuberculous Meningitis.",
-      "titleKo": "결핵성 수막염에서 뇌척수액 세포성 저염증과 신경학적 중증도가 사망 위험을 규정한다",
-      "summaryKo": {
-        "purpose": "결핵성 수막염에서 뇌척수액 세포 면역반응과 사망의 관계 규명",
-        "design": "우간다 발견 코호트 52명(HIV 41명) 뇌척수액 분광 유세포분석, 국제 HARVEST 시험 444명으로 검증",
-        "result": "90일 사망 48%(22/46). 비생존자는 GCS 중앙값 10 대 14, 뇌척수액 CD45+ 백혈구 8,280 대 37,511 cells/mL로 낮았고, 낮은 GCS+낮은 뇌척수액 백혈구 군의 사망이 가장 높음"
-      },
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43235874/",
-      "doi": "10.1093/infdis/jiag630",
-      "detailKo": "목적: 결핵성 수막염에서 뇌척수액 세포 면역반응과 사망의 관계 규명.\n방법: 우간다 발견 코호트 52명(HIV 41명) 뇌척수액 분광 유세포분석, 국제 HARVEST 시험 444명으로 검증.\n결과: 90일 사망 48%(22/46). 비생존자는 GCS 중앙값 10 대 14, 뇌척수액 CD45+ 백혈구 8,280 대 37,511 cells/mL로 낮았고, 낮은 GCS+낮은 뇌척수액 백혈구 군의 사망이 가장 높음.\n의의: 의식 저하와 뇌척수액 염증세포가 적은 상태가 함께 있으면 사망 위험이 크므로, 일반적인 뇌척수액 백혈구 수만으로도 위험 층화에 도움이 될 수 있다."
-    },
-    {
-      "pmid": "43236691",
-      "journal": "Open Forum Infect Dis",
-      "pubDate": "2026-12-23",
-      "titleEn": "Visceral Adiposity as a Predictor of Cardiovascular Risk in People With HIV: Results From the Visceral Adiposity Measurement and Observation Study.",
-      "titleKo": "HIV 감염자에서 내장지방 과다와 심혈관 위험 예측",
-      "summaryKo": {
-        "purpose": "현대 항레트로바이러스 치료 시대 HIV 감염자에서 내장지방 과다의 유병률과 심혈관 위험과의 관계 평가",
-        "design": "안정적으로 바이러스가 억제된 HIV 감염자 170명 다기관 단면연구, CT로 내장지방 측정(≥130 cm2를 과다로 정의)",
-        "result": "내장지방 과다 58%, 정상 BMI에서도 43%. 내장지방 면적은 10년 ASCVD 위험과 상관(ρ=0.426)했고 허리둘레가 BMI보다 탐지에 우수"
-      },
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43236691/",
-      "doi": "10.1093/ofid/ofag785",
-      "detailKo": "목적: 현대 항레트로바이러스 치료 시대 HIV 감염자에서 내장지방 과다의 유병률과 심혈관 위험과의 관계 평가.\n방법: 안정적으로 바이러스가 억제된 HIV 감염자 170명 다기관 단면연구, CT로 내장지방 측정(≥130 cm2를 과다로 정의).\n결과: 내장지방 과다 58%, 정상 BMI에서도 43%. 내장지방 면적은 10년 ASCVD 위험과 상관(ρ=0.426)했고 허리둘레가 BMI보다 탐지에 우수.\n의의: 비만이 아닌 HIV 감염자에서도 내장지방 과다가 흔해 심혈관 위험이 과소평가될 수 있으며, 허리둘레가 간단한 선별 도구가 될 수 있다."
-    },
-    {
-      "pmid": "43234105",
-      "journal": "Am J Infect Control",
-      "pubDate": "2026-12-23",
-      "titleEn": "Risk Profiling Associated with Antimicrobial-Resistant Gram-Negative Bacteria Isolated from Healthcare Workers' Mobile Phones.",
-      "titleKo": "의료진 휴대전화에서 분리된 항생제 내성 그람음성균 관련 위험 프로파일",
-      "summaryKo": {
-        "purpose": "의료진 휴대전화의 항생제 내성 그람음성균 오염과 관련된 위험 요인 프로파일 작성",
-        "design": "멕시코 3차병원 의료진 322명, 28개 부서 대상 전향적 단면연구. MALDI-TOF 동정과 감수성 검사, Enterobacter hormaechei 유전형 분석",
-        "result": "휴대전화 28.3%에서 그람음성균 검출. Acinetobacter baumannii, Pseudomonas aeruginosa 등 포함, E. hormaechei 7개 클론군 중 일부는 부서 간 공유. 소독 프로토콜 부재와 진료 중 지속 사용이 주요 요인"
-      },
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43234105/",
-      "doi": "10.1016/j.ajic.2026.12.014",
-      "detailKo": "목적: 의료진 휴대전화의 항생제 내성 그람음성균 오염과 관련된 위험 요인 프로파일 작성.\n방법: 멕시코 3차병원 의료진 322명, 28개 부서 대상 전향적 단면연구. MALDI-TOF 동정과 감수성 검사, Enterobacter hormaechei 유전형 분석.\n결과: 휴대전화 28.3%에서 그람음성균 검출. Acinetobacter baumannii, Pseudomonas aeruginosa 등 포함, E. hormaechei 7개 클론군 중 일부는 부서 간 공유. 소독 프로토콜 부재와 진료 중 지속 사용이 주요 요인.\n의의: 휴대전화가 내성균의 저장소이자 병원 내 순환 경로가 될 수 있어, 소독 프로토콜·손위생·사용 규정이 필요하다."
-    },
-    {
-      "pmid": "43234104",
-      "journal": "Am J Infect Control",
-      "pubDate": "2026-12-23",
-      "titleEn": "Measles Case Detection and Post-exposure Investigations: Implementation of the I3 and I4 Tool.",
-      "titleKo": "홍역 사례 탐지와 노출 후 조사: I3·I4 도구 적용",
-      "summaryKo": {
-        "purpose": "도시 병원에서 홍역 노출 후 조사를 구조화한 I3(확인-격리-알림)·I4 도구 개발과 적용 평가",
-        "design": "2025년 봄·여름 성인 홍역 사례에 대한 후향적 검토",
-        "result": "노출자 146명 확인, 59명(40.4%) 면역 확인. 30명은 72시간 내 MMR, 임신·면역저하자 4명은 6일 내 면역글로불린 투여. 이차 사례 없음"
-      },
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43234104/",
-      "doi": "10.1016/j.ajic.2026.12.013",
-      "detailKo": "목적: 도시 병원에서 홍역 노출 후 조사를 구조화한 I3(확인-격리-알림)·I4 도구 개발과 적용 평가.\n방법: 2025년 봄·여름 성인 홍역 사례에 대한 후향적 검토.\n결과: 노출자 146명 확인, 59명(40.4%) 면역 확인. 30명은 72시간 내 MMR, 임신·면역저하자 4명은 6일 내 면역글로불린 투여. 이차 사례 없음.\n의의: 구조화된 도구가 노출자 확인, 예방요법, 격리 안내를 신속히 하는 데 도움이 됐고 다른 고위험 감염 노출 조사에도 응용할 수 있다."
-    },
-    {
-      "pmid": "43236014",
-      "journal": "Open Forum Infect Dis",
-      "pubDate": "2026-12-19",
-      "titleEn": "Understanding Equity Gaps in Shared Decision-making During HIV Treatment Review Discussions: Perspectives of People Living With HIV in the \"Ask Us\" Europe Survey.",
-      "titleKo": "유럽 HIV 감염자의 치료 검토 논의에서 공동의사결정의 형평성 격차",
-      "summaryKo": {
-        "purpose": "HIV 치료 검토와 주사제 카보테그라비르+릴피비린 논의가 얼마나 이뤄지는지, 사회인구학적 격차는 어떤지 조사",
-        "design": "유럽 다국가 온라인 설문, 항레트로바이러스 치료 중인 HIV 감염자 1,935명",
-        "result": "지난 1년 내 치료 검토 논의 기억 41.4%. 검토 논의 중 CAB+RPV 논의는 44.8%였고, 논의가 없었던 사람 중 45.1%가 적격하면서 관심이 있었음"
-      },
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43236014/",
-      "doi": "10.1093/ofid/ofag827",
-      "detailKo": "목적: HIV 치료 검토와 주사제 카보테그라비르+릴피비린 논의가 얼마나 이뤄지는지, 사회인구학적 격차는 어떤지 조사.\n방법: 유럽 다국가 온라인 설문, 항레트로바이러스 치료 중인 HIV 감염자 1,935명.\n결과: 지난 1년 내 치료 검토 논의 기억 41.4%. 검토 논의 중 CAB+RPV 논의는 44.8%였고, 논의가 없었던 사람 중 45.1%가 적격하면서 관심이 있었음.\n의의: 치료 검토가 매년 이뤄지지 않고 새 치료 옵션 논의에도 국가·사회적 격차가 있어, 공동의사결정 개선이 필요하다."
-    },
-    {
-      "pmid": "43231637",
-      "journal": "J Infect Dis",
-      "pubDate": "2026-12-23",
-      "titleEn": "A Long-acting Monoclonal Antibody for the Prevention of Argentine Hemorrhagic Fever.",
-      "titleKo": "아르헨티나 출혈열 예방을 위한 지속형 단클론항체",
-      "summaryKo": {
-        "purpose": "후닌바이러스에 대한 반감기 연장 단클론항체 hu199LA의 예방 효과 평가",
-        "design": "비인간 영장류 모델, 감염 1개월 전 5 또는 15 mg/kg 단회 정맥투여",
-        "result": "두 용량 모두 치명적 감염에서 100% 보호, 임상질환은 없었고 일시적 혈액학적 이상만 관찰"
-      },
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43231637/",
-      "doi": "10.1093/infdis/jiag615",
-      "detailKo": "목적: 아르헨티나 출혈열의 원인인 후닌바이러스에 대해, 반감기를 늘린 단클론항체 hu199LA가 예방 효과가 있는지 평가했다.\n방법: 비인간 영장류 모델에서 감염 1개월 전에 hu199LA 5 mg/kg 또는 15 mg/kg을 한 번 정맥투여한 뒤 바이러스에 노출시켰다.\n결과: 두 용량 모두 치명적 감염으로부터 100% 보호했다. 치료받은 동물에서는 임상질환이 나타나지 않았으나, 감염 후 일시적인 혈액학적 이상은 관찰됐다.\n의의: 단회 투여로 한 달 뒤 감염까지 완전 보호가 가능해, 후닌바이러스에 대한 지속형 의료대응수단으로 추가 개발할 근거가 된다. 다만 초록에 동물 수 등 세부 정보는 제시되지 않았다."
     }
   ]
 }
